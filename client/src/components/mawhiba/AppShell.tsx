@@ -85,13 +85,13 @@ export function SiteHeader() {
             );
           })}
         </nav>
-        <div className="header-actions">
+        
         <div className="header-actions">
   <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
   <button className="icon-button search-trigger" aria-label="بحث"><Search size={18} /></button>
 </div>
         </div>
-      </div>
+      
       {open && (
         <div className="mobile-menu">
           {navItems.map((item) => {
