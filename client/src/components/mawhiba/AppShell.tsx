@@ -86,9 +86,10 @@ export function SiteHeader() {
           })}
         </nav>
         <div className="header-actions">
-          <button className="icon-button search-trigger" aria-label="بحث"><Search size={18} /></button>
-          <button className="icon-button desktop-only" aria-label="الإشعارات"><Bell size={18} /></button>
-          <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
+        <div className="header-actions">
+  <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
+  <button className="icon-button search-trigger" aria-label="بحث"><Search size={18} /></button>
+</div>
         </div>
       </div>
       {open && (
