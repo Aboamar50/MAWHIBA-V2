@@ -71,7 +71,7 @@ export function SiteHeader() {
           {open ? <X size={21} /> : <Menu size={21} />}
         </button>
         <Link href="/" className="header-brand" onClick={() => setOpen(false)}>
-     <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-16 w-auto object-contain" />
+     <img src="/mawhiba-logo.jpg" alt="موهبة Mawhiba" className="h-16 w-auto object-contain" />
         </Link>
         <nav className="desktop-nav" aria-label="التنقل الرئيسي">
           {navItems.map((item) => {
