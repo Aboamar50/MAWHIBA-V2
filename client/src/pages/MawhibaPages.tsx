@@ -37,7 +37,7 @@ export function Home() {
     <section className="hero container">
       <div className="hero__image" />
       <div className="hero__overlay" />
-      <div className="hero__content"><span className="eyebrow hero-eyebrow"><Sparkles size={14} /> منصة كرة القدم الشاملة</span><h1>المستقبل يبدأ<br /><em>من هنا</em></h1><p>كل ما يخص كرة القدم في مكان واحد. تابع فريقك، اكتشف موهبتك، وكن أقرب إلى اللعبة.</p><div className="hero__actions"><Link href="/players" className="primary-button">اكتشف المزيد <ChevronLeft size={17} /></Link><Link href="/register" className="ghost-button">أنشئ ملفك الرياضي <ArrowUpRight size={17} /></Link></div><div className="hero__metrics"><span><strong>+2,400</strong> لاعب وموهبة</span><span><strong>+180</strong> نادي وفريق</span><span><strong>+60</strong> بطولة ومسابقة</span></div></div>
+      <div className="hero__content"><span className="eyebrow hero-eyebrow"><Sparkles size={14} /> منصة كرة القدم الشاملة</span><h1><br /><em></em></h1><p>كل ما يخص كرة القدم في مكان واحد. تابع فريقك، اكتشف موهبتك، وكن أقرب إلى اللعبة.</p><div className="hero__actions"><Link href="/players" className="primary-button">اكتشف المزيد <ChevronLeft size={17} /></Link><Link href="/register" className="ghost-button">أنشئ ملفك الرياضي <ArrowUpRight size={17} /></Link></div><div className="hero__metrics"><span><strong>+2,400</strong> لاعب وموهبة</span><span><strong>+180</strong> نادي وفريق</span><span><strong>+60</strong> بطولة ومسابقة</span></div></div>
       <div className="hero__side-note"><span></span><strong></strong><small>Together for a better future</small></div>
       <div className="hero__dots"><span className="is-active" /><span /><span /></div>
     </section>
