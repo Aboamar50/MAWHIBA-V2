@@ -155,3 +155,7 @@ margin-right: auto; }
   margin-top: 90px !important;
   transform: none !important;
 }
+
+.quick-grid {
+  margin-top: 28px !important;
+}
