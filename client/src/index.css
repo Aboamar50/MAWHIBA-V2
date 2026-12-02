@@ -152,5 +152,6 @@ margin-right: auto; }
 
 .primary-button {
   display: inline-block;
-  transform: translateY(35px);
+  margin-top: 90px !important;
+  transform: none !important;
 }
