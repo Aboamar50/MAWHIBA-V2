@@ -145,4 +145,6 @@ margin-right: auto; }
   max-width: 360px;
   border-radius: 12px;
   margin-right: auto;
+  margin-bottom: 120px;
+  mix-blend-mode: screen;
 }
