@@ -37,9 +37,9 @@ export function Home() {
     <section className="hero container">
       <div className="hero__image" />
       <div className="hero__overlay" />
-      <div className="hero__content"><span className="eyebrow hero-eyebrow"><Sparkles size={14} /> منصة كرة القدم الشاملة</span><h1><br /><em></em></h1><p></p><div className="hero__actions"><Link href="/players" className="primary-button">اكتشف المزيد</Link><Link href="/register" className="ghost-button"><ArrowUpRight size={17} /></Link></div><div className="hero__metrics"><span><strong>+2,400</strong> لاعب وموهبة</span><span><strong>+180</strong> نادي وفريق</span><span><strong>+60</strong> بطولة ومسابقة</span></div></div>
-      <div className="hero__side-note"><span></span><strong></strong><small></small></div>
-      <div className="hero__dots"><span className="is-active" /><span /><span /></div>
+      <div className="hero__content"><span className="eyebrow hero-eyebrow"><Sparkles size={14} /> منصة كرة القدم الشاملة</span><h1><br /><em></em></h1><p>كل ما يخص كرة القدم في مكان واحد. تابع فريقك، اكتشف موهبتك، وكن أقرب إلى اللعبة.</p><div className="hero__actions"><Link href="/players" className="primary-button">اكتشف المزيد <ChevronLeft size={17} /></Link><Link href="/register" className="ghost-button"><ArrowUpRight size={17} /></Link></div><div className="hero__metrics"><span><strong>+2,400</strong> لاعب وموهبة</span><span><strong>+180</strong> نادي وفريق</span><span><strong>+60</strong> بطولة ومسابقة</span></div></div><div className="hero__content">...</div>
+      <div className="hero__side-note"><span></span><strong></strong><small>Together for a better future</small></div>
+      <img src="/mawhiba-banner.jpg" alt="موهبة" className="hero-left-banner" /><div className="hero__dots"><span className="is-active" /><span /><span /></div>
     </section>
 
     <section className="container quick-grid"><QuickCard icon={CalendarDays} label="المباريات" title="جدول المباريات" detail="تابع جميع مباريات اليوم والنتائج القادمة" href="/matches" tone="green" /><QuickCard icon={BarChart3} label="البيانات" title="النتائج والإحصائيات" detail="أرقام دقيقة وتحليلات تساعدك على فهم اللعبة" href="/statistics" tone="orange" /><QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" /><QuickCard icon={ShieldIcon} label="الكيانات" title="الأندية والفرق" detail="استكشف ملفات الأندية والفرق المفضلة" href="/clubs" tone="violet" /></section>
