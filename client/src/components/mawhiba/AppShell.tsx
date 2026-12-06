@@ -20,11 +20,12 @@ import {
   UsersRound,
   X,
   Youtube,
+  Home,
   Store,
 } from "lucide-react";
 
 const navItems = [
-{ href: "/", label: "الرئيسية", icon: Sparkles },
+{ href: "/", label: "الرئيسية", icon: Home },
   { href: "/clubs", label: "كرة القدم", icon: Shield },
   { href: "/news", label: "الأخبار", icon: ClipboardList },
   { href: "/competitions", label: "البطولات", icon: Trophy },
