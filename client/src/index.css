@@ -70,8 +70,9 @@ img { max-width: 100%; display: block; }
 .hero { min-height: 482px; position: relative; border: 1px solid rgba(83, 151, 238, .26); border-radius: 0 0 24px 24px; overflow: hidden; isolation: isolate; background: #081d3b; }
 .hero__image { position: absolute; inset: 0; z-index: -3; overflow: hidden; }
 .hero__image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 16, 36, .98) 3%, rgba(5, 19, 40, .95) 40%, rgba(3, 17, 38, .55) 73%, rgba(3, 12, 28, .75));}
-.hero__video-box { position: absolute; left: 44px; top: 50%; transform: translateY(-50%); width: 260px; height: 340px; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.5); z-index: 2; }
-.hero__video { width: 100%; height: 100%; object-fit: cover; }
+.hero__video-box { position: absolute; left: 48px; bottom: 56px; width: 220px; height: 280px; border-radius: 18px; overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08); z-index: 3; }
+.hero__video-box::after { content: ""; position: absolute; inset: 0; border-radius: 18px; box-shadow: inset 0 0 40px rgba(0,0,0,.3); pointer-events: none; }
+.hero__video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .hero__overlay { position: absolute; inset: 0; z-index: -2; background: radial-gradient(circle at 67% 49%, transparent 0, rgba(5, 20, 43, .08) 27%, rgba(5, 15, 32, .46) 75%), linear-gradient(0deg, rgba(6, 20, 40, .72), transparent 40%); }
 .hero__content { width: 57%; padding: 72px 66px 44px; }
 .eyebrow { display: flex; align-items: center; gap: 7px; color: var(--green); font-size: 11px; letter-spacing: .2px; font-weight: 700; text-transform: uppercase; }
