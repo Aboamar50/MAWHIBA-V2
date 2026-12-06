@@ -56,7 +56,7 @@ export function Home() {
 
   
 
-    <section className="container talent-banner"><div className="talent-banner__orb"><Target size={44} /></div><div><span className="eyebrow">مساحتك تبدأ الآن</span><h2>اكتشف موهبتك قبل الجميع</h2><p>أنشئ ملفك الرياضي، أضف إنجازاتك، ودع الأندية والكشافين يتعرفون عليك.</p></div><Link href="/register" className="primary-button">أنشئ ملفك الآن <ChevronLeft size={17} /></Link></section>
+  
 
     <section className="container home-section home-lower-grid"><div className="video-card"><div className="video-card__image"><img src="/mawhiba-hero.jpg" alt="أجواء ملعب كرة القدم" /><span className="play-button"><Play size={23} fill="currentColor" /></span></div><div><span className="eyebrow">شاهد موهبة</span><h3>أكثر من مجرد لعبة</h3><p>قصص اللاعبين، كواليس البطولات، ولحظات لا تنسى.</p></div></div><div className="membership-teaser"><div className="membership-teaser__crown"><Crown size={27} /></div><span className="eyebrow">مزايا حصرية</span><h3>العضويات والاشتراكات</h3><p>كن أقرب إلى اللعبة مع مزايا مصممة لعشاق كرة القدم.</p><Link href="/membership" className="green-link">استعرض العضويات <ChevronLeft size={15} /></Link></div></section>
   </PageShell>;
