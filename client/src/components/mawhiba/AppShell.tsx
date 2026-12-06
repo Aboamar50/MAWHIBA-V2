@@ -20,6 +20,7 @@ import {
   UsersRound,
   X,
   Youtube,
+  Store,
 } from "lucide-react";
 
 const navItems = [
@@ -30,7 +31,14 @@ const navItems = [
   { href: "/news", label: "الأخبار", icon: ClipboardList },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
   
+
+{ href: "/community", label: "المجتمع", icon: Sparkles },
+  { href: "/store", label: "المتجر", icon: Store },
+  { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
+  { href: "/community", label: "المجتمع", icon: Sparkles },
+  { href: "/store", label: "المتجر", icon: Store },
 ];
+
 
 export function MawhibaMark({ compact = false }: { compact?: boolean }) {
   return (
