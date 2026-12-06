@@ -54,7 +54,7 @@ img { max-width: 100%; display: block; }
 .brand-wordmark { display: grid; line-height: 1; gap: 4px; }
 .brand-wordmark strong { font-size: 21px; letter-spacing: -.8px; }
 .brand-wordmark span { direction: ltr; text-align: right; color: var(--muted); font-size: 10px; letter-spacing: .7px; }
-.desktop-nav { display: flex; align-items: stretch; align-self: stretch; gap: 4px; flex: 1; justify-content: center;justify-content: flex-end }
+.desktop-nav { display: flex; align-items: stretch; align-self: stretch; gap: 4px; flex: 1; justify-content: center }
 .nav-item { position: relative; min-width: 70px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; color: #b3c4dc; font-size: 11px; transition: color .2s ease; }
 .nav-item svg { color: #91a7c1; }
 .nav-item:hover, .nav-item.is-active { color: var(--text); }
