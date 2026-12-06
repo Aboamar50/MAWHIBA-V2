@@ -139,7 +139,7 @@ export function SiteFooter() {
           <p>منصة كرة القدم الشاملة التي تجمع اللاعب والمشجع والنادي والكشاف في تجربة واحدة.</p>
           <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
         </div>
-        <div><h4>اكتشف</h4><Link href="/news">الأخبار</Link><Link href="/clubs">الأندية</Link><Link href="/players">اللاعبون</Link><Link href="/competitions">البطولات</Link></div>
+      
         <div><h4>موهبة</h4><Link href="/community">المجتمع</Link><Link href="/directory">الدليل الرياضي</Link><Link href="/membership">العضويات</Link><Link href="/store">المتجر</Link></div>
         <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><a href="#privacy">الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#contact">تواصل معنا</a></div>
       </div>
