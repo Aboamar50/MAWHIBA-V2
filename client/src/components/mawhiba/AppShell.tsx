@@ -160,6 +160,40 @@ useEffect(() => {
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
 
           <p>منصة كرة القدم الشاملة التي تجمع اللاعب والمشجع والنادي والكشاف في تجربة واحدة.</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
+  <span
+    style={{
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "6px",
+      padding: "5px 12px",
+      borderRadius: "999px",
+      background: "rgba(74, 222, 128, 0.12)",
+      border: "1px solid rgba(74, 222, 128, 0.35)",
+      color: "#4ade80",
+      fontSize: "13px",
+      fontWeight: 700,
+    }}
+  >
+    زوار اليوم: {stats.today.toLocaleString("en-US")}
+  </span>
+  <span
+    style={{
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "6px",
+      padding: "5px 12px",
+      borderRadius: "999px",
+      background: "rgba(54, 183, 255, 0.12)",
+      border: "1px solid rgba(54, 183, 255, 0.35)",
+      color: "#38bdf8",
+      fontSize: "13px",
+      fontWeight: 700,
+    }}
+  >
+    إجمالي الزوار: {stats.total.toLocaleString("en-US")}
+  </span>
+</div>
           <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
         </div>
       
