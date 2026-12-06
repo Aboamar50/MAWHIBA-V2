@@ -12,7 +12,6 @@ import {
   MessageCircle,
   Play,
   Search,
-  Shield as ShieldIcon,
   ShoppingBag,
   Sparkles,
   Star,
