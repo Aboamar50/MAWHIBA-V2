@@ -105,18 +105,22 @@ export function SiteHeader() {
       )}
     </header>
     <aside className="left-green-rail" aria-label="اختصارات سريعة">
-    {navItems.map((item) => {
-      const Icon = item.icon;
-      return (
-        <Link key={item.href} href={item.href} title={item.label} className="left-green-rail__item">
-          <Icon size={18} strokeWidth={2.2} />
-        </Link>
-      );
-    })}
-  </aside>
-</>
+      {navItems.map((item) => {
+        const Icon = item.icon;
+        return (
+          <Link key={item.href} href={item.href} title={item.label} className="left-green-rail__item">
+            <Icon size={18} strokeWidth={2.2} />
+          </Link>
+        );
+      })}
+      </aside>
+    </>
   );
-}
+  }
+    
+    
+    
+  
 
 export function SiteFooter() {
   return (
