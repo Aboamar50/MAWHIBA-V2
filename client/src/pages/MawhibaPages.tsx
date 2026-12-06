@@ -54,7 +54,7 @@ export function Home() {
 
     <section className="container home-section"><SectionHeading eyebrow="المنافسة مستمرة" title="أبرز البطولات" href="/competitions" /><div className="competition-grid">{competitions.slice(0, 3).map((item) => <CompetitionCard item={item} key={item.id} />)}</div></section>
 
-    <section className="container home-section"><SectionHeading eyebrow="الكيانات الرياضية" title="الأندية والفرق المميزة" href="/clubs" /><div className="club-grid">{clubs.slice(0, 4).map((club) => <ClubCard club={club} key={club.id} />)}</div></section>
+  
 
     <section className="container talent-banner"><div className="talent-banner__orb"><Target size={44} /></div><div><span className="eyebrow">مساحتك تبدأ الآن</span><h2>اكتشف موهبتك قبل الجميع</h2><p>أنشئ ملفك الرياضي، أضف إنجازاتك، ودع الأندية والكشافين يتعرفون عليك.</p></div><Link href="/register" className="primary-button">أنشئ ملفك الآن <ChevronLeft size={17} /></Link></section>
 
