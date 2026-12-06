@@ -36,6 +36,7 @@ export function Home() {
   return <PageShell wide>
     <section className="hero container">
       <div className="hero__image" />
+      <video autoPlay loop muted playsInline className="hero__video"><source src="/mawhiba-video.mp4" type="video/mp4" /></video>
       <div className="hero__overlay" />
       <div className="hero__content"><span className="eyebrow hero-eyebrow"><Sparkles size={14} /> منصة كرة القدم الشاملة</span><h1>المستقبل يبدأ<br /><em>من هنا</em></h1><p>كل ما يخص كرة القدم في مكان واحد. تابع فريقك، اكتشف موهبتك، وكن أقرب إلى اللعبة.</p><div className="hero__actions"><Link href="/players" className="primary-button">اكتشف المزيد <ChevronLeft size={17} /></Link><Link href="/register" className="ghost-button">أنشئ ملفك الرياضي <ArrowUpRight size={17} /></Link></div><div className="hero__metrics"><span><strong>+2,400</strong> لاعب وموهبة</span><span><strong>+180</strong> نادي وفريق</span><span><strong>+60</strong> بطولة ومسابقة</span></div></div>
       <div className="hero__side-note"><span>معًا نحو</span><strong>مستقبل أفضل</strong><small>Together for a better future</small></div>
@@ -48,7 +49,7 @@ export function Home() {
     <section className="container quick-grid"><QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" /> 
 <QuickCard icon={CalendarDays} label="المنافسات" title="جدول المباريات" detail="متابعة مواعيد ونتائج المباريات" href="/competitions" tone="green" />
 <QuickCard icon={FileText} label="البيانات" title="الإحصائيات" detail="أرقام وإحصائيات اللاعبين والفرق" href="/stats" tone="orange" />
-    <section className="container home-section"><SectionHeading eyebrow="من قلب الحدث" title="آخر الأخبار" description="ابقَ على اطلاع بكل ما يدور في عالم كرة القدم." href="/news" /><div className="news-grid">{news.slice(0, 3).map((item, index) => <NewsCard item={item} featured={index === 0} key={item.id} />)}</div></section>
+س
     <QuickCard icon={FileText} label="التحليل" title="المحللون" detail="قراءات فنية وتحليلات المباريات" href="/news" tone="blue" /></section>
 
     <section className="container home-section"><SectionHeading eyebrow="المنافسة مستمرة" title="أبرز البطولات" href="/competitions" /><div className="competition-grid">{competitions.slice(0, 3).map((item) => <CompetitionCard item={item} key={item.id} />)}</div></section>
