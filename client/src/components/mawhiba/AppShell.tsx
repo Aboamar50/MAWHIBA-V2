@@ -65,6 +65,7 @@ export function SiteHeader() {
   const [location] = useLocation();
   const [open, setOpen] = useState(false);
   return (
+    <>
     <header className="site-header">
       <div className="site-header__inner">
         <button className="icon-button mobile-only" onClick={() => setOpen((value) => !value)} aria-label="فتح القائمة">
@@ -103,6 +104,17 @@ export function SiteHeader() {
         </div>
       )}
     </header>
+    <aside className="left-green-rail" aria-label="اختصارات سريعة">
+    {navItems.map((item) => {
+      const Icon = item.icon;
+      return (
+        <Link key={item.href} href={item.href} title={item.label} className="left-green-rail__item">
+          <Icon size={18} strokeWidth={2.2} />
+        </Link>
+      );
+    })}
+  </aside>
+</>
   );
 }
 
