@@ -112,7 +112,7 @@ export function SiteFooter() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
-```[cite: 17, 20]
+
           <p>منصة كرة القدم الشاملة التي تجمع اللاعب والمشجع والنادي والكشاف في تجربة واحدة.</p>
           <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
         </div>
