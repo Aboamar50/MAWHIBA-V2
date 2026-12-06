@@ -24,8 +24,8 @@ import {
 
 const navItems = [
   { href: "/", label: "الرئيسية", icon: Sparkles },
-  { href: "/clubs", label: "الأندية", icon: Shield },
-  { href: "/teams", label: "الفرق", icon: UsersRound },
+  { href: "/clubs", label: "كرة القدم", icon: Shield },
+  
   { href: "/competitions", label: "البطولات", icon: Trophy },
   { href: "/news", label: "الأخبار", icon: ClipboardList },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
