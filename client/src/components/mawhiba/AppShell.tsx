@@ -29,7 +29,7 @@ const navItems = [
   { href: "/competitions", label: "البطولات", icon: Trophy },
   { href: "/news", label: "الأخبار", icon: ClipboardList },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
-  { href: "/gallery", label: "المعرض", icon: GalleryVerticalEnd },
+  { href: "/gallery", label: "متجر", icon: GalleryVerticalEnd },
 ];
 
 export function MawhibaMark({ compact = false }: { compact?: boolean }) {
