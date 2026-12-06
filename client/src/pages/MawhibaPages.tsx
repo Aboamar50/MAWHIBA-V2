@@ -216,3 +216,17 @@ export function CommunityPage() {
     </PageShell>
   );
 }
+export function DirectoryPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="دليل موهبة"
+          title="الدليل"
+          description="تصفح الأقسام والعضويات المتاحة في المنصة."
+          accent="blue"
+        />
+      </div>
+    </PageShell>
+  );
+}
