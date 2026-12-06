@@ -24,19 +24,11 @@ import {
 } from "lucide-react";
 
 const navItems = [
-  { href: "/", label: "الرئيسية", icon: Sparkles },
+{ href: "/", label: "الرئيسية", icon: Sparkles },
   { href: "/clubs", label: "كرة القدم", icon: Shield },
-  
-  { href: "/competitions", label: "البطولات", icon: Trophy },
   { href: "/news", label: "الأخبار", icon: ClipboardList },
+  { href: "/competitions", label: "البطولات", icon: Trophy },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
-  
-
-{ href: "/community", label: "المجتمع", icon: Sparkles },
-  { href: "/store", label: "المتجر", icon: Store },
-  { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
-  { href: "/community", label: "المجتمع", icon: Sparkles },
-  { href: "/store", label: "المتجر", icon: Store },
 ];
 
 
