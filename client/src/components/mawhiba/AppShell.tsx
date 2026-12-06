@@ -166,11 +166,7 @@ useEffect(() => {
         <div><h4>موهبة</h4><Link href="/community">المجتمع</Link><Link href="/directory">الدليل الرياضي</Link><Link href="/membership">العضويات</Link><Link href="/store">المتجر</Link></div>
         <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><a href="#privacy">الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#contact">تواصل معنا</a></div>
       </div>
-      <div className="container footer-bottom"><span>© 2026 موهبة — أكثر من مجرد لعبة<span style={{ display: "inline-flex", gap: "14px", color: "#4ade80", fontWeight: 600 }}>
-  <span>زوار اليوم: {stats.today.toLocaleString("en-US")}</span>
-  <span>•</span>
-  <span>إجمالي الزوار: {stats.total.toLocaleString("en-US")}</span>
-</span></span><span>صُمم بشغف لكرة القدم</span></div>
+<div className="container footer-bottom"><span>© 2026 موهبة – أكثر من مجرد لعبة</span><span>صُمم بشغف لكرة القدم</span></div>
     </footer>
   );
 }
