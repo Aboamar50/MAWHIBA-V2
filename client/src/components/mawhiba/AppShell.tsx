@@ -79,7 +79,7 @@ export function SiteHeader() {
             const Icon = item.icon;
             return (
               <Link key={item.href} href={item.href} className={`nav-item ${active ? "is-active" : ""}`}>
-                <Icon size={16} strokeWidth={active ? 2.5 : 1.8} />
+              
                 <span>{item.label}</span>
               </Link>
             );
