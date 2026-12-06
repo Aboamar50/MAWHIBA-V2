@@ -23,7 +23,7 @@ import {
   UsersRound,
   Zap,
 } from "lucide-react";
-import type { ComponentType } from "react";
+import { useState, useEffect, type ComponentType } from "react";
 import { Link, useRoute } from "wouter";
 import { clubs, competitions, directory, matches, membershipPlans, news, players, standings, teams } from "@/lib/mockData";
 import { EmptyAction, FilterBar, LogoStrip, MatchRow, MawhibaMark, PageHero, PageShell, SectionHeading, StatTile, TeamBadge } from "@/components/mawhiba/AppShell";
@@ -106,22 +106,113 @@ export function StandingsPage() { return <PageShell><div className="container pa
 
 export function StatisticsPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="البيانات تصنع الفرق" title="الإحصائيات" description="نظرة أعمق على أداء اللاعبين والفرق والبطولات." accent="orange" /><div className="stat-grid"><StatTile label="مباراة هذا الموسم" value="248" change="+18% عن الموسم الماضي" icon={CalendarDays} tone="blue" /><StatTile label="إجمالي الأهداف" value="684" change="متوسط 2.7 لكل مباراة" icon={Target} tone="green" /><StatTile label="مواهب مكتشفة" value="1,246" change="هذا العام" icon={Sparkles} tone="orange" /><StatTile label="دقة البيانات" value="98.6%" change="تحديث مباشر" icon={LineChart} tone="blue" /></div><div className="analytics-grid"><div className="chart-card"><div className="chart-card__head"><div><span className="eyebrow">الأداء الهجومي</span><h3>الأهداف خلال الموسم</h3></div><span className="chart-value">+24.8%</span></div><div className="fake-chart"><div className="chart-y"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div className="chart-lines"><div className="chart-line" /><div className="chart-line" /><div className="chart-line" /><div className="chart-line" /><div className="chart-line" /><svg viewBox="0 0 620 180" preserveAspectRatio="none"><path d="M4 150 C80 145 88 108 150 120 S232 84 280 105 S350 35 402 74 S485 42 540 58 S578 20 616 30" fill="none" stroke="#8bff3e" strokeWidth="4" strokeLinecap="round" /><path d="M4 150 C80 145 88 108 150 120 S232 84 280 105 S350 35 402 74 S485 42 540 58 S578 20 616 30 V180 H4Z" fill="url(#chartFill)" opacity=".16" /><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop stopColor="#8bff3e" /><stop offset="1" stopColor="#8bff3e" stopOpacity="0" /></linearGradient></defs></svg></div></div><div className="chart-x"><span>أغسطس</span><span>سبتمبر</span><span>أكتوبر</span><span>نوفمبر</span><span>ديسمبر</span><span>يناير</span></div></div><div className="leaders-card"><SectionHeading eyebrow="الأفضل" title="متصدرون" /><div className="leader-list">{players.slice(0, 4).map((player, index) => <Link href={`/players/${player.id}`} key={player.id}><span className="leader-rank">0{index + 1}</span><TeamBadge initials={player.name.slice(0, 1)} color={player.color} size="sm" /><span><strong>{player.name}</strong><small>{player.position}</small></span><b>{player.goals}<small> أهداف</small></b></Link>)}</div></div></div></div></PageShell>; }
 
-export function CommunityPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="نبض المدرجات" title="مجتمع موهبة" description="شارك رأيك، تابع النقاشات، وكن جزءًا من القصة." accent="blue"><Link href="/register" className="primary-button">انضم إلى المجتمع <UsersRound size={16} /></Link></PageHero><div className="community-layout"><div className="feed"><div className="compose-card"><TeamBadge initials="م" color="#8bff3e" size="md" /><div><strong>شارك لحظتك الرياضية</strong><p>اكتب منشورًا أو شارك صورة من المدرجات...</p></div><button className="primary-button">منشور جديد</button></div>{["الهلال والاتحاد.. من تتوقع أن يحسم القمة؟", "الموهبة لا تنتظر، الموهبة تُكتشف. سعيد بانضمامي إلى مجتمع موهبة!", "أفضل مباراة شاهدتها هذا الموسم كانت في الجولة الماضية."].map((post, index) => <div className="post-card" key={post}><div className="post-card__head"><TeamBadge initials={index === 0 ? "ر" : index === 1 ? "س" : "م"} color={index === 0 ? "#4d8dff" : "#f2bb48"} size="sm" /><span><strong>{index === 0 ? "راشد العتيبي" : index === 1 ? "سارة محمد" : "مشجع موهبة"}</strong><small>منذ {index + 1} ساعة</small></span><button>•••</button></div><p>{post}</p><div className="post-card__actions"><span><Heart size={17} /> {index * 12 + 18}</span><span><MessageCircle size={17} /> {index * 4 + 5}</span><span><ArrowUpRight size={17} /> مشاركة</span></div></div>)}</div><aside className="community-side"><div className="poll-card"><span className="eyebrow">صوت الجمهور</span><h3>من يفوز في القمة القادمة؟</h3><div className="poll-option"><span>الهلال</span><b>58%</b><i style={{ width: "58%" }} /></div><div className="poll-option"><span>الاتحاد</span><b>42%</b><i style={{ width: "42%" }} /></div><button className="outline-button full-width">صوّت الآن</button></div><div className="trending-card"><span className="eyebrow">الأكثر تداولًا</span>{["#قمة_الجولة", "#اكتشف_موهبتك", "#دوري_روشن"].map((tag, i) => <div key={tag}><b>0{i + 1}</b><span>{tag}</span><small>{120 - i * 24} منشور</small></div>)}</div></aside></div></div></PageShell>; }
+export function CommunityPage() {
+  const [votedFor, setVotedFor] = useState<number | null>(null);
+  const [voteNotice, setVoteNotice] = useState<string>("");
 
-export function DirectoryPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="الدليل الرياضي" title="خبراء اللعبة" description="ابحث عن المدربين والأطباء والحكام والمحللين والكشافين والوسطاء." accent="green" /><FilterBar><button className="filter-pill is-active">كل الفئات</button><button className="filter-pill">المدربون</button><button className="filter-pill">الكشافون</button><button className="filter-pill">المحللون</button></FilterBar><div className="directory-grid">{directory.map((item) => <Link href="/directory" className="directory-card" key={item.name}><span className="directory-card__icon"><UsersRound size={23} /></span><div><h3>{item.name}</h3><p>{item.description}</p><strong>{item.count} ملفًا</strong></div><ChevronLeft size={18} /></Link>)}</div></div></PageShell>; }
+  useEffect(() => {
+    const saved = localStorage.getItem("mawhiba_guest_star_vote");
+    if (saved !== null && saved !== "") {
+      setVotedFor(Number(saved));
+    }
+  }, []);
 
-export function MembershipPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="مزايا حصرية" title="العضويات" description="اختر التجربة التي تناسب علاقتك باللعبة." accent="orange" /><div className="membership-grid">{membershipPlans.map((plan, index) => <div className={`plan-card ${index === 2 ? "plan-card--featured" : ""}`} key={plan.name}>{index === 2 && <span className="plan-card__badge">الأكثر اختيارًا</span>}<div className="plan-card__icon" style={{ color: plan.color }}><Crown size={25} /></div><h3>{plan.name}</h3><strong>{plan.price}</strong><p>مزايا مصممة لعشاق كرة القدم.</p><ul>{plan.features.map((feature) => <li key={feature}><Check size={16} />{feature}</li>)}</ul><button className={index === 2 ? "primary-button" : "outline-button"}>اختر العضوية</button></div>)}</div></div></PageShell>; }
+  const handleStarVote = (index: number) => {
+    if (votedFor !== null) {
+      if (votedFor === index) {
+        setVoteNotice("لقد منحت نجمتك الواحدة لهذا المشارك بالفعل ولا يمكن تكرار التصويت للزائر.");
+      } else {
+        setVoteNotice("الزائر مسموح له بنجمة واحدة لشخص واحد فقط؛ اشترك في عضوية للتصويت للجميع.");
+      }
+      return;
+    }
+    setVotedFor(index);
+    localStorage.setItem("mawhiba_guest_star_vote", String(index));
+    setVoteNotice("تم تسجيل نجمتك الواحدة بنجاح لدعم هذا المشارك.");
+  };
 
-export function StorePage() { return <PageShell><div className="container page-content"><PageHero eyebrow="متجر موهبة" title="منتجات تعبر عن شغفك" description="قمصان، إكسسوارات، وتجارب مميزة لعشاق اللعبة." accent="green"><button className="primary-button">تسوق الآن <ShoppingBag size={16} /></button></PageHero><div className="store-grid">{["قميص موهبة الرسمي", "وشاح المدرجات", "كوب موهبة الرياضي", "حزمة المشجع الذهبي"].map((product, index) => <div className="product-card" key={product}><div className={`product-card__visual product-card__visual--${index + 1}`}><ShoppingBag size={38} /></div><div><span>منتجات موهبة</span><h3>{product}</h3><strong>{[149, 79, 39, 229][index]} ر.س</strong></div><button className="icon-button"><ShoppingBag size={17} /></button></div>)}</div></div></PageShell>; }
-
-export function AdvertisingPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="للشركاء والعلامات" title="الإعلانات التجارية" description="ضع علامتك في قلب مجتمع كرة القدم مع حلول إعلانية مرنة." accent="blue"><button className="primary-button">اطلب باقة إعلانية <ArrowUpRight size={16} /></button></PageHero><div className="ad-solutions"><div><span className="eyebrow">لماذا موهبة؟</span><h2>تحدث إلى جمهور<br /><em>يعيش اللعبة</em></h2><p>من الظهور في الصفحة الرئيسية إلى رعاية البطولات، نصمم لك حضورًا يجمع الوضوح والتأثير.</p></div><div className="ad-metrics"><StatTile label="زائر شهريًا" value="+180K" icon={UsersRound} tone="blue" /><StatTile label="تفاعل الجمهور" value="86%" icon={Heart} tone="green" /><StatTile label="بطولة نشطة" value="24" icon={Trophy} tone="orange" /></div></div></div></PageShell>; }
-
-export function AccountPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="مساحتك الشخصية" title="الحساب" description="أدر ملفك الرياضي، متابعاتك، وعضويتك من مكان واحد." accent="green"><Link href="/login" className="primary-button">تسجيل الدخول <LockKeyhole size={16} /></Link></PageHero><div className="account-grid"><div className="account-card account-card--profile"><div className="account-avatar"><UserRound size={37} /></div><span className="eyebrow">ملفك الرياضي</span><h3>أنشئ حضورك في اللعبة</h3><p>أضف مركزك، فريقك، إنجازاتك وفيديوهاتك ليكتشفك المهتمون.</p><Link href="/register" className="primary-button">إنشاء ملف <ChevronLeft size={16} /></Link></div><div className="account-menu">{[[UserRound, "الملف الشخصي", "بياناتك وملفك الرياضي"], [Heart, "المفضلة", "الأندية والفرق التي تتابعها"], [Bell, "الإشعارات", "تنبيهات المباريات والأخبار"], [Crown, "العضوية", "إدارة مزايا اشتراكك"]].map(([Icon, title, desc]) => <Link href="/account" key={title as string}><span className="menu-icon"><Icon size={19} /></span><span><strong>{title as string}</strong><small>{desc as string}</small></span><ChevronLeft size={16} /></Link>)}</div></div></div></PageShell>; }
-
-function Bell({ size }: { size?: number }) { return <svg width={size ?? 20} height={size ?? 20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" /></svg>; }
-
-export function LoginPage({ register = false }: { register?: boolean }) { return <PageShell><div className="auth-page container"><div className="auth-art"><MawhibaMark /><span className="eyebrow">{register ? "ابدأ رحلتك" : "مرحبًا بعودتك"}</span><h1>{register ? "أنشئ حضورك في اللعبة" : "كل لحظة تبدأ بتسجيل الدخول"}</h1><p>{register ? "انضم إلى مجتمع موهبة واكتشف مساحة جديدة لشغفك الرياضي." : "تابع فريقك، احفظ المفضلة، وكن أقرب إلى كل مباراة."}</p><div className="auth-art__orb"><Sparkles size={42} /></div></div><div className="auth-card"><span className="eyebrow">موهبة</span><h2>{register ? "إنشاء حساب جديد" : "تسجيل الدخول"}</h2><p>{register ? "أدخل بياناتك لإنشاء ملفك الرياضي." : "أدخل بياناتك للوصول إلى حسابك."}</p>{register && <label>الاسم الكامل<input placeholder="اكتب اسمك" /></label>}<label>البريد الإلكتروني<input type="email" placeholder="name@example.com" /></label><label>كلمة المرور<input type="password" placeholder="••••••••" /></label>{!register && <div className="auth-options"><label className="check-label"><input type="checkbox" /> تذكرني</label><a href="#forgot">نسيت كلمة المرور؟</a></div>}<button className="primary-button full-width">{register ? "إنشاء الحساب" : "تسجيل الدخول"} <ChevronLeft size={16} /></button><div className="auth-divider"><span>أو</span></div><button className="outline-button full-width">المتابعة بحساب Google</button><p className="auth-switch">{register ? "لديك حساب بالفعل؟" : "ليس لديك حساب؟"} <Link href={register ? "/login" : "/register"}>{register ? "تسجيل الدخول" : "أنشئ حسابك"}</Link></p></div></div></PageShell>; }
-
-export function GalleryPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="من ذاكرة اللعبة" title="المعرض" description="صور ولحظات من البطولات والملاعب ومجتمع موهبة." accent="blue" /><div className="gallery-grid">{["/mawhiba-hero.jpg", "/mawhiba-hero.jpg", "/mawhiba-hero.jpg", "/mawhiba-hero.jpg", "/mawhiba-hero.jpg", "/mawhiba-hero.jpg"].map((src, index) => <div className={`gallery-item gallery-item--${index % 3 + 1}`} key={`${src}-${index}`} style={{ backgroundImage: `url(${src})` }}><span>{index % 2 === 0 ? "لحظات المباراة" : "من مجتمع موهبة"}</span></div>)}</div></div></PageShell>; }
-
-export function NotFoundPage() { return <PageShell><div className="container"><EmptyAction title="الصفحة غير موجودة" description="ربما انتقل هذا المحتوى أو لم يتم إنشاؤه بعد." href="/" label="العودة إلى الرئيسية" /></div></PageShell>; }
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero eyebrow="نبض المدرجات" title="مجتمع موهبة" description="شارك رأيك، تابع النقاشات، وكن جزءاً من القصة." accent="blue">
+          <Link href="/register" className="primary-button">انضم إلى المجتمع <UsersRound size={16} /></Link>
+        </PageHero>
+        {voteNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(56, 189, 248, 0.12)", border: "1px solid rgba(56, 189, 248, 0.35)", color: "#e0f2fe", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>{voteNotice}</span>
+            <Link href="/account" style={{ color: "#4ade80", fontWeight: 700, textDecoration: "underline" }}>استعرض العضويات</Link>
+          </div>
+        )}
+        <div className="community-layout">
+          <div className="feed">
+            <div className="compose-card">
+              <TeamBadge initials="م" color="#8bff3e" size="md" />
+              <div>
+                <strong>شارك لحظتك الرياضية</strong>
+                <p>اكتب منشوراً أو شارك صورة من المدرجات...</p>
+              </div>
+              <button className="primary-button">منشور جديد</button>
+            </div>
+            {["الموهبة لا تنتظر، الموهبة تُكتشف", "الهلال والاتحاد.. من تتوقع أن يحسم القمة؟", "أفضل مباراة شاهدتها هذا الموسم كانت في الجولة الماضية مع موهبة"].map((post, index) => {
+              const authorName = index === 0 ? "راشد العتيبي" : index === 1 ? "سارة محمد" : "مشجع موهبة";
+              const isSelectedByGuest = votedFor === index;
+              const isBlockedOther = votedFor !== null && votedFor !== index;
+              const baseStars = (index + 1) * 14 + (isSelectedByGuest ? 1 : 0);
+              return (
+                <div className="post-card" key={post}>
+                  <div className="post-card__head">
+                    <TeamBadge initials={index === 0 ? "ر" : index === 1 ? "س" : "م"} color={index === 0 ? "#4d8dff" : "#f2bb48"} size="sm" />
+                    <div>
+                      <strong>{authorName}</strong>
+                      <small>منذ {index + 1} ساعة</small>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleStarVote(index)}
+                      disabled={isBlockedOther}
+                      style={{
+                        marginRight: "auto",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "6px",
+                        padding: "6px 12px",
+                        borderRadius: "999px",
+                        border: isSelectedByGuest ? "1px solid #facc15" : "1px solid rgba(255,255,255,0.18)",
+                        background: isSelectedByGuest ? "rgba(250, 204, 21, 0.18)" : "rgba(255,255,255,0.06)",
+                        color: isSelectedByGuest ? "#fde047" : isBlockedOther ? "#94a3b8" : "#f8fafc",
+                        cursor: isBlockedOther ? "not-allowed" : "pointer",
+                        fontSize: "12px",
+                        fontWeight: 700,
+                      }}
+                    >
+                      <Star size={14} />
+                      <span>{isSelectedByGuest ? `نجمتك (${baseStars})` : `نجمة واحدة (${baseStars})`}</span>
+                    </button>
+                  </div>
+                  <p>{post}</p>
+                  <div className="post-card__actions">
+                    <span><Heart size={17} /> {index * 12 + 18}</span>
+                    <span><MessageCircle size={17} /> {index * 4 + 5}</span>
+                    <span><ArrowUpRight size={17} /> مشاركة</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <aside className="community-side">
+            <div className="poll-card">
+              <span className="eyebrow">صوت الجمهور</span>
+              <h3>من يفوز في القمة القادمة؟</h3>
+              <p style={{ fontSize: "13px", opacity: 0.85, marginTop: "8px" }}>
+                التوقعات ومنح النجمات للأندية والتصويت للجميع متاحة لأصحاب العضويات المسجلين؛ للزائر نجمة واحدة لمشارك واحد فقط.
+              </p>
+              <Link href="/account" className="primary-button" style={{ marginTop: "12px", display: "inline-flex" }}>
+                اشترك أو سجل الدخول
+              </Link>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </PageShell>
+  );
+}
