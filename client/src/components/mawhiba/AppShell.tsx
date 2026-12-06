@@ -130,6 +130,29 @@ export function SiteHeader() {
   
 
 export function SiteFooter() {
+const [stats, setStats] = useState({ today: 1, total: 1 });
+
+useEffect(() => {
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const savedDate = localStorage.getItem("mawhiba_visit_date");
+  let todayCount = Number(localStorage.getItem("mawhiba_today_visits") || "0");
+  let totalCount = Number(localStorage.getItem("mawhiba_total_visits") || "0");
+
+  if (savedDate !== todayKey) {
+    todayCount = 0;
+    localStorage.setItem("mawhiba_visit_date", todayKey);
+  }
+
+  if (!sessionStorage.getItem("mawhiba_counted")) {
+    todayCount += 1;
+    totalCount += 1;
+    localStorage.setItem("mawhiba_today_visits", String(todayCount));
+    localStorage.setItem("mawhiba_total_visits", String(totalCount));
+    sessionStorage.setItem("mawhiba_counted", "1");
+  }
+
+  setStats({ today: todayCount, total: totalCount });
+}, []);
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
@@ -143,7 +166,11 @@ export function SiteFooter() {
         <div><h4>موهبة</h4><Link href="/community">المجتمع</Link><Link href="/directory">الدليل الرياضي</Link><Link href="/membership">العضويات</Link><Link href="/store">المتجر</Link></div>
         <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><a href="#privacy">الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#contact">تواصل معنا</a></div>
       </div>
-      <div className="container footer-bottom"><span>© 2026 موهبة — أكثر من مجرد لعبة</span><span>صُمم بشغف لكرة القدم</span></div>
+      <div className="container footer-bottom"><span>© 2026 موهبة — أكثر من مجرد لعبة<span style={{ display: "inline-flex", gap: "14px", color: "#4ade80", fontWeight: 600 }}>
+  <span>زوار اليوم: {stats.today.toLocaleString("en-US")}</span>
+  <span>•</span>
+  <span>إجمالي الزوار: {stats.total.toLocaleString("en-US")}</span>
+</span></span><span>صُمم بشغف لكرة القدم</span></div>
     </footer>
   );
 }
