@@ -113,6 +113,12 @@ export function SiteHeader() {
           </Link>
         );
       })}
+      <Link href="/community" title="المجتمع" className="left-green-rail__item">
+        <Sparkles size={18} strokeWidth={2.2} />
+      </Link>
+      <Link href="/store" title="المتجر" className="left-green-rail__item">
+        <ShoppingBag size={18} strokeWidth={2.2} />
+      </Link>
       </aside>
     </>
   );
