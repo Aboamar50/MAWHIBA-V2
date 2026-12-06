@@ -47,7 +47,7 @@ img { max-width: 100%; display: block; }
 .page-content { padding-top: 52px; }
 
 .site-header { height: 76px; background: rgba(5, 18, 37, .84); border-bottom: 1px solid rgba(133, 184, 240, .14); position: sticky; top: 0; z-index: 40; backdrop-filter: blur(22px); }
-.site-header__inner { width: min(1260px, calc(100% - 40px)); height: 100%; margin-inline: auto;margin-left: 24px; display: flex; align-items: center; gap: 24px;flex-direction: row-reverse; }
+.site-header__inner { width: min(1260px, calc(100% - 40px)); height: 100%; margin-inline: auto;margin-left: 24px; display: flex; align-items: center; gap: 24px;flex-direction: row-reverse;padding-left: 24px }
 .header-brand { flex: 0 0 auto; }
 .brand-lockup { display: inline-flex; align-items: center; gap: 9px; color: var(--text); }
 .brand-mark { width: 44px; height: 44px; filter: drop-shadow(0 0 13px rgba(62, 151, 255, .38)); }
