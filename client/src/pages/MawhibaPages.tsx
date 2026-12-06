@@ -46,11 +46,10 @@ export function Home() {
 
 <section className="container quick-grid"><QuickCard icon={ShieldIcon} label="الكيانات" title="الأندية" detail="استكشف ملفات الأندية المفضلة" href="/clubs" tone="violet" /><QuickCard icon={ShieldIcon} label="الكيانات" title="الفرق" detail="استكشف ملفات الفرق المفضلة" href="/teams" tone="green" />
 <QuickCard icon={CalendarDays} label="المواهب" title="اللاعبون" detail="تعرف على نجوم الملعب والمواهب الصاعدة" href="/players" tone="orange" />
-  <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" /></section>
-    <section className="container quick-grid"><QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" /> 
+  <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
+   <QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" /> 
 <QuickCard icon={CalendarDays} label="المنافسات" title="جدول المباريات" detail="متابعة مواعيد ونتائج المباريات" href="/competitions" tone="green" />
 <QuickCard icon={FileText} label="البيانات" title="الإحصائيات" detail="أرقام وإحصائيات اللاعبين والفرق" href="/stats" tone="orange" />
-س
     <QuickCard icon={FileText} label="التحليل" title="المحللون" detail="قراءات فنية وتحليلات المباريات" href="/news" tone="blue" /></section>
 
     <section className="container home-section"><SectionHeading eyebrow="المنافسة مستمرة" title="أبرز البطولات" href="/competitions" /><div className="competition-grid">{competitions.slice(0, 3).map((item) => <CompetitionCard item={item} key={item.id} />)}</div></section>
