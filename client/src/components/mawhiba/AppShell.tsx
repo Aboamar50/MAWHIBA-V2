@@ -28,7 +28,9 @@ const navItems = [
 { href: "/", label: "الرئيسية", icon: Home },
   { href: "/clubs", label: "كرة القدم", icon: Shield },
   { href: "/news", label: "الأخبار", icon: ClipboardList },
-  { href: "/competitions", label: "البطولات", icon: Trophy },
+{ href: "/analysts", label: "محللون", icon: BarChart3 },
+  { href: "/matches", label: "المباريات", icon: ClipboardList },
+  { href: "/community", label: "مجتمع موهبة", icon: Shield },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
 ];
 
