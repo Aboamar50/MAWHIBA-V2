@@ -77,7 +77,48 @@ export function NewsPage() { return <PageShell><div className="container page-co
 
 export function NewsDetailPage() { const [, params] = useRoute("/news/:id"); const item = news.find((entry) => entry.id === params?.id) ?? news[0]; return <PageShell><div className="container detail-page"><Link href="/news" className="back-link"><ChevronLeft size={15} /> العودة إلى الأخبار</Link><span className="eyebrow">{item.category}</span><h1>{item.title}</h1><div className="detail-meta">{item.time} <span>•</span> بقلم فريق موهبة</div><img className="detail-cover" src={item.image} alt="" /><div className="detail-copy"><p>{item.excerpt}</p><p>في موهبة نتابع التفاصيل التي تصنع الفرق، من أخبار الأندية إلى رحلة اللاعبين والمواهب الصاعدة. هذه الصفحة نموذج جاهز لعرض المقال الكامل مع الصور والوسائط والتعليقات.</p><blockquote>كرة القدم ليست نتيجة فقط، بل قصة تبدأ قبل صافرة البداية.</blockquote><p>يمكن للمطور لاحقًا ربط هذه الصفحة بنظام إدارة المحتوى أو API، مع إضافة المشاركة والحفظ والتعليقات.</p></div></div></PageShell>; }
 
-export function ClubsPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="الكيانات الرياضية" title="الأندية" description="استكشف الأندية، تاريخها، فرقها، ولاعبيها في مكان واحد." /><FilterBar><button className="filter-pill is-active">كل المدن</button><button className="filter-pill">الرياض</button><button className="filter-pill">جدة</button><button className="filter-pill">الخبر</button></FilterBar><div className="club-grid club-grid--listing">{clubs.map((club) => <ClubCard club={club} key={club.id} />)}</div></div></PageShell>; }
+export function ClubsPage() {
+  const [lockedNotice, setLockedNotice] = useState(false);
+
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero eyebrow="الكيانات الرياضية" title="الأندية" description="للزائر استعراض أول نادي فقط؛ لفتح باقي الأندية يلزم الاشتراك." />
+        {lockedNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>اطلب اشتراك لفتح باقي الأندية والاطلاع على تفاصيلها.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+        )}
+        <FilterBar>
+          <button type="button" className="filter-pill is-active">كل المدن</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>الرياض (اشتراك)</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>جدة (اشتراك)</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>الخبر (اشتراك)</button>
+        </FilterBar>
+        <div className="club-grid club-grid--listing">
+          {clubs.map((club, index) =>
+            index === 0 ? (
+              <ClubCard club={club} key={club.id} />
+            ) : (
+              <div
+                key={club.id}
+                onClick={() => setLockedNotice(true)}
+                style={{ cursor: "pointer", opacity: 0.75 }}
+              >
+                <div className="club-card">
+                  <div className="club-card__logo"><TeamBadge initials={club.initials} color={club.color} size="lg" /></div>
+                  <div><span>{club.city}</span><h3>{club.name}</h3><small>اطلب اشتراك لفتح هذا النادي</small></div>
+                  <ChevronLeft size={19} />
+                </div>
+              </div>
+            )
+          )}
+        </div>
+      </div>
+    </PageShell>
+  );
+}
 
 export function ClubDetailPage() { const [, params] = useRoute("/clubs/:id"); const club = clubs.find((entry) => entry.id === params?.id) ?? clubs[0]; const clubPlayers = players.filter((player) => player.club === club.name); return <PageShell><div className="container detail-page"><Link href="/clubs" className="back-link"><ChevronLeft size={15} /> كل الأندية</Link><div className="entity-header"><TeamBadge initials={club.initials} color={club.color} size="lg" /><div><span className="eyebrow">ملف النادي</span><h1>{club.name}</h1><p>{club.city} · تأسس {club.founded} · {club.stadium}</p></div><button className="outline-button"><Heart size={16} /> متابعة النادي</button></div><div className="tabs"><span className="is-active">نظرة عامة</span><span>الفرق</span><span>اللاعبون</span><span>المباريات</span><span>الإنجازات</span></div><div className="detail-columns"><div><SectionHeading title="عن النادي" /><div className="prose-card"><p>{club.name} من الكيانات الرياضية التي تملك حضورًا جماهيريًا كبيرًا، وتظهر هذه المساحة كنموذج لعرض نبذة النادي وتاريخه وأبرز محطاته.</p></div><SectionHeading title="اللاعبون المميزون" href="/players" /><div className="mini-player-list">{(clubPlayers.length ? clubPlayers : players.slice(0, 3)).map((player) => <Link href={`/players/${player.id}`} className="mini-player" key={player.id}><TeamBadge initials={player.name.slice(0, 1)} color={player.color} size="sm" /><span><strong>{player.name}</strong><small>{player.position}</small></span><ChevronLeft size={15} /></Link>)}</div></div><aside className="side-panel"><span className="eyebrow">إحصائيات النادي</span><StatTile label="المتابعون" value={club.followers} icon={UsersRound} tone="blue" /><StatTile label="الفريق الأول" value="28 لاعبًا" icon={ShieldIcon} tone="green" /><StatTile label="المباريات" value="24" icon={CalendarDays} tone="orange" /></aside></div></div></PageShell>; }
 
