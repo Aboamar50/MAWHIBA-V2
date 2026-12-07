@@ -30,8 +30,9 @@ const navItems = [
   { href: "/news", label: "الأخبار", icon: ClipboardList },
 { href: "/analysts", label: "محللون", icon: BarChart3 },
   { href: "/matches", label: "المباريات", icon: ClipboardList },
-  { href: "/community", label: "مجتمع موهبة", icon: Shield },
   { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
+  { href: "/community", label: "مجتمع موهبة", icon: Shield },
+ 
 ];
 
 
