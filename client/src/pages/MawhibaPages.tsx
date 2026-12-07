@@ -240,15 +240,139 @@ export function MembershipPage() {
         <div className="stat-grid">
           {membershipPlans.map((plan, index) => (
             <StatTile
-              key={plan.id ?? plan.name ?? index}
-              label={plan.name ?? "عضوية"}
-              value={plan.price ?? "متاحة"}
-              change={plan.badge ?? "مزايا منصة موهبة"}
+              key={plan.name ?? index}
+              label={plan.name}
+              value={plan.price}
+              change={plan.features?.[0] ?? "مزايا منصة موهبة"}
               icon={Crown}
               tone={index === 0 ? "blue" : index === 1 ? "green" : "orange"}
             />
           ))}
         </div>
+      </div>
+    </PageShell>
+  );
+}
+
+export function StorePage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="متجر موهبة"
+          title="المتجر الرياضي"
+          description="تصفح المستلزمات والمنتجات الرياضية الرسمية في المنصة."
+          accent="orange"
+        />
+        <EmptyAction
+          title="المنتجات متاحة للاستعراض للزوار"
+          description="يمكنك تصفح المنتجات كزائر؛ أتمم تسجيل الدخول أو الاشتراك لإتمام الطلبات."
+          href="/account"
+          label="سجل الدخول للمتابعة"
+        />
+      </div>
+    </PageShell>
+  );
+}
+
+export function AdvertisingPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="الشراكات والرعاية"
+          title="الإعلانات والرعاية"
+          description="فرص الرعاية والظهور للأندية والبطولات عبر منصة موهبة."
+          accent="blue"
+        />
+        <EmptyAction
+          title="مساحات الرعاية الرياضية"
+          description="تواصل معنا أو أنشئ حساب إدارة نادي لاستعراض باقات الرعاية الرسمية."
+          href="/account"
+          label="بوابة العضويات"
+        />
+      </div>
+    </PageShell>
+  );
+}
+
+export function AccountPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="الحساب والعضويات"
+          title="حسابك في موهبة"
+          description="أنت تتصفح المنصة حاليًا بصفة زائر بصلاحيات مشاهدة وتصويت بنجمة واحدة فقط."
+          accent="green"
+        />
+        <div className="stat-grid">
+          <StatTile label="العضوية البرونزية" value="للجمهور" change="التفاعل والتصويت المفتوح" icon={UsersRound} tone="blue" />
+          <StatTile label="العضوية الفضية" value="منسوب الأندية والفرق" change="ملفات اللاعبين والفرق" icon={Star} tone="green" />
+          <StatTile label="العضوية الذهبية" value="إدارة الأندية والفرق" change="إدارة النادي ورفع الصور" icon={Crown} tone="orange" />
+        </div>
+        <div style={{ marginTop: "20px", display: "flex", gap: "12px", flexWrap: "wrap" }}>
+          <Link href="/login" className="primary-button">تسجيل الدخول</Link>
+          <Link href="/register" className="ghost-button">إنشاء حساب جديد</Link>
+        </div>
+      </div>
+    </PageShell>
+  );
+}
+
+export function LoginPage({ register = false }: { register?: boolean }) {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow={register ? "انضم إلى موهبة" : "مرحبًا بعودتك"}
+          title={register ? "إنشاء حساب جديد" : "تسجيل الدخول"}
+          description={register ? "اختر عضويتك المناسبة: العضوية البرونزية للجمهور، الفضية لمنسوبي الأندية والفرق، أو الذهبية لإدارة الأندية والفرق." : "سجّل دخولك للوصول إلى صلاحيات عضويتك الكاملة."}
+          accent="blue"
+        />
+        <EmptyAction
+          title={register ? "التسجيل واختيار العضوية" : "بوابة الدخول للأعضاء"}
+          description="الزائر يملك صلاحية التصفح ونجمة واحدة فقط؛ فعّل عضويتك لفتح جميع المزايا."
+          href="/"
+          label="العودة للرئيسية كزائر"
+        />
+      </div>
+    </PageShell>
+  );
+}
+
+export function GalleryPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="عدسة الملاعب"
+          title="معرض الصور"
+          description="لقطات مصورة من الأندية والفرق والمنافسات الرياضية."
+          accent="blue"
+        />
+        <EmptyAction
+          title="معرض الصور الرسمي"
+          description="تُعرض هنا الصور المعتمدة المرفوعة من إدارات الأندية والفرق."
+          href="/clubs"
+          label="استكشف الأندية"
+        />
+      </div>
+    </PageShell>
+  );
+}
+
+export function NotFoundPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="404"
+          title="الصفحة غير موجودة"
+          description="الرابط الذي طلبته غير متوفر حاليًا في المنصة."
+          accent="orange"
+        />
+        <Link href="/" className="primary-button">العودة إلى الصفحة الرئيسية</Link>
       </div>
     </PageShell>
   );
