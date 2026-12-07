@@ -75,7 +75,7 @@ function ClubCard({ club }: { club: typeof clubs[number] }) {
 
 export function NewsPage() { return <PageShell><div className="container page-content"><PageHero eyebrow="من قلب الحدث" title="الأخبار" description="آخر الأخبار والتحليلات من الملاعب المحلية والعالمية." accent="blue" /><FilterBar><button className="filter-pill is-active">الكل</button><button className="filter-pill">محلي</button><button className="filter-pill">عالمي</button><button className="filter-pill">مواهب</button></FilterBar><div className="news-grid news-grid--listing">{news.map((item) => <NewsCard item={item} featured={false} key={item.id} />)}</div></div></PageShell>; }
 
-export function NewsDetailPage() { const [, params] = useRoute("/news/:id"); const item = news.find((entry) => entry.id === params?.id) ?? news[0]; return <PageShell><div className="container detail-page"><Link href="/news" className="back-link"><ChevronLeft size={15} /> العودة إلى الأخبار</Link><span className="eyebrow">{item.category}</span><h1>{item.title}</h1><div className="detail-meta">{item.time} <span>•</span> بقلم فريق موهبة</div><img className="detail-cover" src={item.image} alt="" /><div className="detail-copy"><p>{item.excerpt}</p><p>في موهبة نتابع التفاصيل التي تصنع الفرق، من أخبار الأندية إلى رحلة اللاعبين والمواهب الصاعدة. هذه الصفحة نموذج جاهز لعرض المقال الكامل مع الصور والوسائط والتعليقات.</p><blockquote>كرة القدم ليست نتيجة فقط، بل قصة تبدأ قبل صافرة البداية.</blockquote><p>يمكن للمطور لاحقًا ربط هذه الصفحة بنظام إدارة المحتوى أو API، مع إضافة المشاركة والحفظ والتعليقات.</p></div></div></PageShell>; }
+export function NewsDetailPage() { const [, params] = useRoute("/news/:id"); const item = news.find((entry) => entry.id === params?.id) ?? news[0]; return <PageShell><div className="container detail-page"><Link href="/news" className="back-link"><ChevronLeft size={15} /> العودة إلى الأخبار</Link><span className="eyebrow">{item.category}</span><h1>{item.title}</h1><p>لعرض تفاصيل الخبر الكاملة والملفات المرفقة، يلزم تفعيل الاشتراك.</p><Link href="/account" className="primary-button">اطلب اشتراك</Link></div></PageShell>; }
 export function ClubsPage() {
   const [lockedNotice, setLockedNotice] = useState(false);
 
@@ -296,12 +296,29 @@ export function LoginPage() {
 }
 
 export function MatchesPage() {
+  const [lockedNotice, setLockedNotice] = useState(false);
+
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="المباريات" title="جدول المباريات" description="متابعة جدول المباريات والنتائج." />
-        <div>
-          {matches.map((match) => <MatchRow match={match} key={match.id} />)}
+        <PageHero eyebrow="المنافسات" title="جدول المباريات" description="استعراض عام لجدول المباريات للمشاهدة فقط؛ ولفتح التفاصيل يلزم اشتراك." />
+        {lockedNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>لعرض تفاصيل المباراة والنتائج الكاملة، يلزم تفعيل الاشتراك.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+        )}
+        <div className="club-grid club-grid--listing">
+          {matches.map((match) => (
+            <div key={match.id} onClick={() => setLockedNotice(true)} style={{ cursor: "pointer" }} className="club-card">
+              <div>
+                <span>{match.date}</span>
+                <h3>{match.home} ضد {match.away}</h3>
+                <small>{match.time} · اضغط لطلب اشتراك</small>
+              </div>
+              <ChevronLeft size={19} />
+            </div>
+          ))}
         </div>
       </div>
     </PageShell>
@@ -383,20 +400,28 @@ export function PlayersPage() {
     </PageShell>
   );
 }
-
 export function StandingsPage() {
+  const [lockedNotice, setLockedNotice] = useState(false);
+
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="المنافسات" title="جدول الترتيب" description="ترتيب الفرق والنقاط في البطولات." />
+        <PageHero eyebrow="المنافسات" title="جدول الترتيب" description="استعراض عام لجدول الترتيب للمشاهدة فقط؛ ولفتح التفاصيل يلزم اشتراك." />
+        {lockedNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>لعرض تفاصيل الترتيب الكاملة وسجل المواجهات، يلزم تفعيل الاشتراك.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+        )}
         <div className="club-grid club-grid--listing">
           {standings.map((row, index) => (
-            <div key={index} className="club-card">
+            <div key={index} onClick={() => setLockedNotice(true)} style={{ cursor: "pointer" }} className="club-card">
               <div>
                 <span>المركز {index + 1}</span>
                 <h3>{row.team}</h3>
-                <small>{row.points} نقطة</small>
+                <small>{row.points} نقطة · اضغط لطلب اشتراك</small>
               </div>
+              <ChevronLeft size={19} />
             </div>
           ))}
         </div>
@@ -405,14 +430,29 @@ export function StandingsPage() {
   );
 }
 export function StatisticsPage() {
+  const [lockedNotice, setLockedNotice] = useState(false);
+
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="التحليلات" title="الإحصائيات" description="ملخص الأرقام والإحصائيات الرياضية في المنصة." />
+        <PageHero eyebrow="التحليلات" title="الإحصائيات" description="استعراض عام للإحصائيات للمشاهدة فقط؛ ولفتح التفاصيل يلزم اشتراك." />
+        {lockedNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>لعرض التفاصيل الإحصائية الكاملة، يلزم تفعيل الاشتراك.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+        )}
+        <div onClick={() => setLockedNotice(true)} style={{ cursor: "pointer" }} className="membership-teaser">
+          <h3>مؤشرات الأداء والبطولات</h3>
+          <p>اضغط لطلب اشتراك والاطلاع على التفاصيل الإحصائية المتقدمة.</p>
+        </div>
       </div>
     </PageShell>
   );
 }
+  
+
+
 
 export function StorePage() {
   return (

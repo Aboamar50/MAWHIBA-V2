@@ -22,7 +22,7 @@ import {
   PlayerDetailPage,
   PlayersPage,
   StandingsPage,
-  StatisticsPage,
+StatisticsPage,
   StorePage,
   TeamDetailPage,
   TeamsPage,
