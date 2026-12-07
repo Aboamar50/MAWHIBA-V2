@@ -189,10 +189,7 @@ export function CompetitionsPage() {
             <span>قسم البطولات مخصص للمشتركين؛ لمتابعة التفاصيل الكاملة يلزم تفعيل الاشتراك.</span>
             <Link href="/account" className="primary-button">اطلب اشتراك</Link>
           </div>
-          <div className="competition-grid">
-            {competitions.map((item) => <CompetitionCard item={item} key={item.id} />)}
-          </div>   {competitions.map((item) => <CompetitionCard item={item} key={item.id} />)}
-        
+
       </div>
     </PageShell>
     
