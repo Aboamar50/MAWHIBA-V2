@@ -52,7 +52,7 @@ function Router() {
     <Route path="/advertising" component={AdvertisingPage} />
     <Route path="/account" component={AccountPage} />
     <Route path="/login" component={() => <LoginPage />} />
-    <Route path="/register" component={() => <LoginPage register />} />
+  
     <Route path="/gallery" component={GalleryPage} />
     <Route path="/404" component={NotFoundPage} />
     <Route component={NotFoundPage} />
