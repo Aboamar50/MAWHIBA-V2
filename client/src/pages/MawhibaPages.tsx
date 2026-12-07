@@ -83,6 +83,39 @@ export function ClubsPage() {
   return (
     <PageShell>
       <div className="container page-content">
+        <PageHero eyebrow="الكيانات الرياضية" title="الأندية" description="للزائر استعراض البطاقة الأولى فقط؛ وبعد ذلك يلزم الاشتراك." />
+        {lockedNotice && (
+          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>اطلب اشتراك لفتح باقي البطاقات والدخول إلى التفاصيل.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+        )}
+        <FilterBar>
+          <button type="button" className="filter-pill is-active">كل المدن</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>الرياض (اشتراك)</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>جدة (اشتراك)</button>
+          <button type="button" className="filter-pill" onClick={() => setLockedNotice(true)}>الخبر (اشتراك)</button>
+        </FilterBar>
+        <div className="club-grid club-grid--listing">
+          {clubs.slice(0, 1).map((club) => (
+            <div key={club.id} onClick={() => setLockedNotice(true)} style={{ cursor: "pointer" }}>
+              <div className="club-card">
+                <div className="club-card__logo"><TeamBadge initials={club.initials} color={club.color} size="lg" /></div>
+                <div><span>{club.city}</span><h3>{club.name}</h3><small>{club.followers} متابع · اضغط للمتابعة باشتراك</small></div>
+                <ChevronLeft size={19} />
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </PageShell>
+  );
+}
+  const [lockedNotice, setLockedNotice] = useState(false);
+
+  return (
+    <PageShell>
+      <div className="container page-content">
         <PageHero eyebrow="الكيانات الرياضية" title="الأندية" description="للزائر استعراض أول نادي فقط؛ لفتح باقي الأندية يلزم الاشتراك." />
         {lockedNotice && (
           <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
