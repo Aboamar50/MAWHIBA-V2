@@ -128,7 +128,7 @@ export function SiteHeader() {
         const RailIcon = entry.icon;
         return (
           <Link key={entry.label} href={entry.href} title={entry.label} className="left-green-rail__item">
-            <RailIcon size={18} strokeWidth={2.2} color="#22c55e" />
+          <RailIcon size={18} strokeWidth={2.2} color="#f97316" />
           </Link>
     ); })}
 
