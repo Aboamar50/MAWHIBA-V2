@@ -109,20 +109,23 @@ export function SiteHeader() {
       )}
     </header>
     <aside className="left-green-rail" aria-label="اختصارات سريعة">
-      {navItems.map((item) => {
-        const Icon = item.icon;
+{[
+        { href: "/account?tab=favorites", label: "المفضلة", icon: Shield },
+        { href: "/account?tab=notifications", label: "التنبيهات", icon: ClipboardList },
+        { href: "/account?tab=messages", label: "الرسائل", icon: BarChart3 },
+        { href: "/account?tab=history", label: "سجل المشاهدة", icon: Home },
+        { href: "/account?tab=saved", label: "المحفوظات", icon: ShoppingBag },
+        { href: "/account?tab=schedule", label: "مواعيدي", icon: ClipboardList },
+        { href: "/account?tab=assistant", label: "مساعد موهبة", icon: Sparkles },
+        { href: "/account", label: "حسابي", icon: Shield },
+      ].map((entry) => {
+        const RailIcon = entry.icon;
         return (
-          <Link key={item.href} href={item.href} title={item.label} className="left-green-rail__item">
-            <Icon size={18} strokeWidth={2.2} />
+          <Link key={entry.label} href={entry.href} title={entry.label} className="left-green-rail__item">
+            <RailIcon size={18} strokeWidth={2.2} color="#22c55e" />
           </Link>
         );
       })}
-      <Link href="/community" title="المجتمع" className="left-green-rail__item">
-        <Sparkles size={18} strokeWidth={2.2} />
-      </Link>
-      <Link href="/store" title="المتجر" className="left-green-rail__item">
-        <ShoppingBag size={18} strokeWidth={2.2} />
-      </Link>
       </aside>
     </>
   );
