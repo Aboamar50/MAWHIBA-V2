@@ -225,4 +225,31 @@ export function DirectoryPage() {
       </div>
     </PageShell>
   );
+
+}
+export function MembershipPage() {
+  return (
+    <PageShell>
+      <div className="container page-content">
+        <PageHero
+          eyebrow="العضويات والاشتراكات"
+          title="العضويات"
+          description="اختر العضوية المناسبة لك في منصة موهبة."
+          accent="green"
+        />
+        <div className="stat-grid">
+          {membershipPlans.map((plan, index) => (
+            <StatTile
+              key={plan.id ?? plan.name ?? index}
+              label={plan.name ?? "عضوية"}
+              value={plan.price ?? "متاحة"}
+              change={plan.badge ?? "مزايا منصة موهبة"}
+              icon={Crown}
+              tone={index === 0 ? "blue" : index === 1 ? "green" : "orange"}
+            />
+          ))}
+        </div>
+      </div>
+    </PageShell>
+  );
 }
