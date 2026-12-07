@@ -2,7 +2,6 @@ import { useState, useEffect, type ComponentType, type ReactNode } from "react";
 import { Link, useLocation } from "wouter";
 import {
   BarChart3,
-  Bell,
   CalendarDays,
   ChevronLeft,
   CircleUserRound,
@@ -22,6 +21,14 @@ import {
   Youtube,
   Home,
   Store,
+  User,
+  Star,
+  Bell,
+  Mail,
+  Clock,
+  Bookmark,
+  Calendar,
+  Bot,
 } from "lucide-react";
 
 const navItems = [
@@ -108,24 +115,23 @@ export function SiteHeader() {
         </div>
       )}
     </header>
-    <aside className="left-green-rail" aria-label="اختصارات سريعة">
-{[
-        { href: "/account?tab=favorites", label: "المفضلة", icon: Shield },
-        { href: "/account?tab=notifications", label: "التنبيهات", icon: ClipboardList },
-        { href: "/account?tab=messages", label: "الرسائل", icon: BarChart3 },
-        { href: "/account?tab=history", label: "سجل المشاهدة", icon: Home },
-        { href: "/account?tab=saved", label: "المحفوظات", icon: ShoppingBag },
-        { href: "/account?tab=schedule", label: "مواعيدي", icon: ClipboardList },
-        { href: "/account?tab=assistant", label: "مساعد موهبة", icon: Sparkles },
-        { href: "/account", label: "حسابي", icon: Shield },
+    <aside className="left-green-rail" aria-label="اختصارات سريعة">{[
+        { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
+        { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
+        { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
+        { href: "/account?tab=history", label: "سجل المشاهدة", icon: Clock },
+        { href: "/account?tab=saved", label: "المحفوظات", icon: Bookmark },
+        { href: "/account?tab=schedule", label: "مواعيدي", icon: Calendar },
+        { href: "/account?tab=assistant", label: "مساعد موهبة", icon: Bot },
+        { href: "/account", label: "حسابي", icon: User },
       ].map((entry) => {
         const RailIcon = entry.icon;
         return (
           <Link key={entry.label} href={entry.href} title={entry.label} className="left-green-rail__item">
             <RailIcon size={18} strokeWidth={2.2} color="#22c55e" />
           </Link>
-        );
-      })}
+    ); })}
+
       </aside>
     </>
   );
