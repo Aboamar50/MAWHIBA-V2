@@ -442,15 +442,11 @@ export function StatisticsPage() {
     <PageShell>
       <div className="container page-content">
         <PageHero eyebrow="التحليلات" title="الإحصائيات" description="استعراض عام للإحصائيات للمشاهدة فقط؛ ولفتح التفاصيل يلزم اشتراك." />
-        {lockedNotice && (
-          <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
-            <span>لعرض التفاصيل الإحصائية الكاملة، يلزم تفعيل الاشتراك.</span>
+<div style={{ marginTop: "12px", padding: "20px", borderRadius: "12px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "grid", gap: "12px" }}>
+          <strong>قسم الإحصائيات مخصص للمشتركين فقط؛ لفتح البيانات الكاملة يلزم تفعيل الاشتراك.</strong>
+          <div>
             <Link href="/account" className="primary-button">اطلب اشتراك</Link>
           </div>
-        )}
-        <div onClick={() => setLockedNotice(true)} style={{ cursor: "pointer" }} className="membership-teaser">
-          <h3>مؤشرات الأداء والبطولات</h3>
-          <p>اضغط لطلب اشتراك والاطلاع على التفاصيل الإحصائية المتقدمة.</p>
         </div>
       </div>
     </PageShell>
