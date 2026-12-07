@@ -183,13 +183,19 @@ export function ClubDetailPage() {
 export function CompetitionsPage() {
   return (
     <PageShell>
-      <div className="container page-content">
-        <PageHero eyebrow="المنافسات" title="البطولات" description="استعراض البطولات والمسابقات الرياضية." />
-        <div className="competition-grid">
-          {competitions.map((item) => <CompetitionCard item={item} key={item.id} />)}
-        </div>
+     <div className="container page-content">
+          <PageHero eyebrow="المنافسات" title="البطولات" description="البطولات والمسابقات الرياضية" />
+          <div style={{ marginBottom: "16px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
+            <span>قسم البطولات مخصص للمشتركين؛ لمتابعة التفاصيل الكاملة يلزم تفعيل الاشتراك.</span>
+            <Link href="/account" className="primary-button">اطلب اشتراك</Link>
+          </div>
+          <div className="competition-grid">
+            {competitions.map((item) => <CompetitionCard item={item} key={item.id} />)}
+          </div>   {competitions.map((item) => <CompetitionCard item={item} key={item.id} />)}
+        
       </div>
     </PageShell>
+    
   );
 }
 
