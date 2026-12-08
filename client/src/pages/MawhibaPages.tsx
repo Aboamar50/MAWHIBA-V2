@@ -60,9 +60,20 @@ export function Home() {
 
 
       <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
-      <QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" />
-      <QuickCard icon={CalendarDays} label="المنافسات" title="جدول المباريات" detail="متابعة مواعيد ونتائج المباريات" href="/competitions" tone="green" />
-      <QuickCard icon={FileText} label="البيانات" title="الإحصائيات" detail="أرقام وإحصائيات اللاعبين والفرق" href="/stats" tone="orange" />
+<div className="quick-card">
+        <div className="quick-card__head">
+          <CalendarDays size={18} />
+          <span>المنافسات</span>
+        </div>
+        <h3>المباريات</h3>
+        <p>جدول الترتيب، جدول المباريات، نتائج المباريات، لايف</p>
+        <div className="quick-card__actions">
+          <Link href="/competitions">جدول الترتيب</Link>
+          <Link href="/competitions">جدول المباريات</Link>
+          <Link href="/competitions">نتائج المباريات</Link>
+          <Link href="/live">لايف</Link>
+        </div>
+      </div>
       <QuickCard icon={FileText} label="التحليل" title="المحللون" detail="قراءات فنية وتحليلات المباريات" href="/news" tone="blue" /></section>
 
     <section className="container home-section"><SectionHeading eyebrow="المنافسة مستمرة" title="أبرز البطولات" href="/competitions" /><div className="competition-grid">{competitions.slice(0, 3).map((item) => <CompetitionCard item={item} key={item.id} />)}</div></section>
