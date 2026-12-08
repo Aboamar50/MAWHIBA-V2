@@ -137,7 +137,7 @@ export function SiteHeader() {
           <Link href="/membership" onClick={() => setOpen(false)}><Crown size={18} />العضويات</Link>
         </div>
       )}
-    </header><aside className="left-green-rail" aria-label="اختصارات سريعة" style={{ background: "transparent", border: "none", boxShadow: "none" }}>{[
+    </header><aside className="left-green-rail" aria-label="اختصارات سريعة" >{[
         { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
@@ -191,13 +191,49 @@ useEffect(() => {
     <footer className="site-footer">
       <div className="container footer-grid">
 <div className="footer-brand" style={{ order: 99, textAlign: "left", marginLeft: "auto" }}>
-          <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" style={{ marginLeft: "auto" }} />
-          <p>منصة موهبة لكرة القدم الشاملة</p>
-          <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span></div>
+          <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" style={{ marginLeft: "auto" }}/>
+
+          منصة موهبة لكرة القدم الشاملة
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
+  <span
+    style={{
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "6px",
+      padding: "5px 12px",
+      borderRadius: "999px",
+      background: "rgba(74, 222, 128, 0.12)",
+      border: "1px solid rgba(74, 222, 128, 0.35)",
+      color: "#4ade80",
+      fontSize: "13px",
+      fontWeight: 700,
+    }}
+  >
+    زوار اليوم: {stats.today.toLocaleString("en-US")}
+  </span>
+  <span
+    style={{
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "6px",
+      padding: "5px 12px",
+      borderRadius: "999px",
+      background: "rgba(54, 183, 255, 0.12)",
+      border: "1px solid rgba(54, 183, 255, 0.35)",
+      color: "#38bdf8",
+      fontSize: "13px",
+      fontWeight: 700,
+    }}
+  >
+    إجمالي الزوار: {stats.total.toLocaleString("en-US")}
+  </span>
+</div>
+          <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
         </div>
-        <div><h4>موهبة</h4><Link href="/community">المجتمع</Link><Link href="/directory">الدليل الرياضي</Link></div>
-        <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><a href="#privacy">الخصوصية</a></div>
-        </div>
+      
+        <div><h4>موهبة</h4><Link href="/community">المجتمع</Link><Link href="/directory">الدليل الرياضي</Link><Link href="/membership">العضويات</Link><Link href="/store">المتجر</Link></div>
+        <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><a href="#privacy">الخصوصية</a><a href="#terms">الشروط والأحكام</a><a href="#contact">تواصل معنا</a></div>
+      </div>
 <div className="container footer-bottom"><span>© 2026 موهبة – أكثر من مجرد لعبة</span><span>صُمم بشغف لكرة القدم</span></div>
     </footer>
   );
