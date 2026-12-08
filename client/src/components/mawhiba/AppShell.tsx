@@ -80,25 +80,53 @@ export function SiteHeader() {
           {open ? <X size={21} /> : <Menu size={21} />}
         </button>
         <Link href="/" className="header-brand" onClick={() => setOpen(false)}>
-     <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
-        </Link>
-        <nav className="desktop-nav" aria-label="التنقل الرئيسي">
-          {navItems.map((item) => {
-            const active = location === item.href || (item.href !== "/" && location.startsWith(item.href));
-            const Icon = item.icon;
-            return (
-              <Link key={item.href} href={item.href} className={`nav-item ${active ? "is-active" : ""}`}>
-              
-                <span>{item.label}</span>
-              </Link>
-            );
-          })}
-        </nav>
-        
-        <div className="header-actions">
-  <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
-  <button className="icon-button search-trigger" aria-label="بحث"><Search size={18} /></button>
-</div>
+   <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
+      </Link>
+      <button
+        type="button"
+        className="lang-toggle-btn"
+        onClick={() => {
+          const nextLang = document.documentElement.lang === "en" ? "ar" : "en";
+          document.documentElement.lang = nextLang;
+          document.documentElement.dir = nextLang === "ar" ? "rtl" : "ltr";
+        }}
+        aria-label="تبديل اللغة العربية والإنجليزية"
+        style={{
+          marginInlineStart: "10px",
+          padding: "4px 10px",
+          borderRadius: "8px",
+          border: "1px solid rgba(255,255,255,0.22)",
+          background: "rgba(255,255,255,0.08)",
+          color: "#ffffff",
+          fontSize: "12px",
+          fontWeight: 700,
+          cursor: "pointer",
+        }}
+      >
+        EN / AR
+      </button>
+      <button
+        type="button"
+        className="icon-button search-trigger"
+        aria-label="بحث"
+        style={{ marginInlineEnd: "12px" }}
+      >
+        <Search size={18} />
+      </button>
+      <nav className="desktop-nav" aria-label="التنقل الرئيسي">
+        {navItems.map((item) => {
+          const active = location === item.href || (item.href !== "/" && location.startsWith(item.href));
+          const Icon = item.icon;
+          return (
+            <Link key={item.href} href={item.href} className={`nav-item ${active ? "is-active" : ""}`}>
+              <span>{item.label}</span>
+            </Link>
+          );
+        })}
+      </nav>
+      <div className="header-actions">
+        <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
+      </div>
         </div>
       
       {open && (
