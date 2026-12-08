@@ -191,9 +191,9 @@ useEffect(() => {
     <footer className="site-footer">
       <div className="container footer-grid">
 <div className="footer-brand" style={{ order: 99, textAlign: "left", marginLeft: "auto" }}>
-          <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" style={{ marginLeft: "auto" }}/>
+          <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
 
-          منصة موهبة لكرة القدم الشاملة
+        منصة موهبة لكرة القدم الشاملة
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
   <span
     style={{
