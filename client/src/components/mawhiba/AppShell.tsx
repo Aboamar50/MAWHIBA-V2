@@ -30,16 +30,13 @@ import {
   Calendar,
   Bot,
 } from "lucide-react";
-
 const navItems = [
-{ href: "/", label: "الرئيسية", icon: Home },
+  { href: "/", label: "الرئيسية", icon: Home },
   { href: "/clubs", label: "كرة القدم", icon: Shield },
-  { href: "/news", label: "الأخبار", icon: ClipboardList },
-{ href: "/analysts", label: "محللون", icon: BarChart3 },
   { href: "/matches", label: "المباريات", icon: ClipboardList },
-  { href: "/statistics", label: "الإحصائيات", icon: BarChart3 },
-  { href: "/community", label: "مجتمع موهبة", icon: Shield },
- 
+  { href: "/competitions", label: "المنافسات", icon: Trophy },
+  { href: "/news", label: "الأخبار", icon: ClipboardList },
+  { href: "/live", label: "لايف", icon: Sparkles },
 ];
 
 
@@ -129,6 +126,7 @@ export function SiteHeader() {
         return (
           <Link key={entry.label} href={entry.href} title={entry.label} className="left-green-rail__item">
           <RailIcon size={18} strokeWidth={2.2} color="#f97316" />
+
           </Link>
     ); })}
 
