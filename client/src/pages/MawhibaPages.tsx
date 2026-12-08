@@ -82,32 +82,7 @@ export function Home() {
           <Link href="/competitions">الدواري</Link>
         </div>
       </div>
-    <div className="quick-card">
-        <div className="quick-card__head">
-          <Trophy size={18} />
-          <span>الكيانات</span>
-        </div>
-        <h3>كرة القدم</h3>
-        <p>الأندية، الفرق، اللاعبون</p>
-        <div className="quick-card__actions">
-          <Link href="/clubs">الأندية</Link>
-          <Link href="/teams">الفرق</Link>
-          <Link href="/players">اللاعبون</Link>
-        </div>
-      </div>
-      <div className="quick-card">
-        <div className="quick-card__head">
-          <Trophy size={18} />
-          <span>الفعاليات</span>
-        </div>
-        <h3>الفعاليات</h3>
-        <p>البطولات، الدواري</p>
-        <div className="quick-card__actions">
-          <Link href="/competitions">البطولات</Link>
-          <Link href="/competitions">الدواري</Link>
-        </div>
-      </div>
-
+  
 
       <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
       <QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" />
