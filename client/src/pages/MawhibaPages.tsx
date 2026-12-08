@@ -43,8 +43,22 @@ export function Home() {
       <div className="hero__dots"><span className="is-active" /><span /><span /></div>
     </section>
 
-    <section className="container quick-grid"><QuickCard icon={ShieldIcon} label="الكيانات" title="الأندية" detail="استكشف ملفات الأندية المفضلة" href="/clubs" tone="violet" /><QuickCard icon={ShieldIcon} label="الكيانات" title="الفرق" detail="استكشف ملفات الفرق المفضلة" href="/teams" tone="green" />
-      <QuickCard icon={CalendarDays} label="المواهب" title="اللاعبون" detail="تعرف على نجوم الملعب والمواهب الصاعدة" href="/players" tone="orange" />
+   <section className="container quick-grid">
+    <div className="quick-card">
+        <div className="quick-card__head">
+          <Trophy size={18} />
+          <span>الكيانات</span>
+        </div>
+        <h3>كرة القدم</h3>
+        <p>الأندية، الفرق، اللاعبون</p>
+        <div className="quick-card__actions">
+          <Link href="/clubs">الأندية</Link>
+          <Link href="/teams">الفرق</Link>
+          <Link href="/players">اللاعبون</Link>
+        </div>
+      </div>
+
+
       <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
       <QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" />
       <QuickCard icon={CalendarDays} label="المنافسات" title="جدول المباريات" detail="متابعة مواعيد ونتائج المباريات" href="/competitions" tone="green" />
