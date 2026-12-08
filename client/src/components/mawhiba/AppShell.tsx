@@ -190,7 +190,7 @@ useEffect(() => {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
-       <div className="footer-brand" style={{ order: 99 }}>
+       <div className="footer-brand">
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
 
         منصة موهبة لكرة القدم الشاملة
