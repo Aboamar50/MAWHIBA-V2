@@ -236,7 +236,7 @@ useEffect(() => {
         </div>
       
 
-        <div><h4>مساعدة</h4><Link href="/account">الحساب</Link><Link href="/membership">العضوية</Link><a href="#privacy">الخصوصية</a></div>  الشروط والحكام </div>
+        <div><h4>مساعدة</h4><Link href="/account">الحساب</Link>الشروط والحكام<Link href="/membership">العضوية</Link><a href="#privacy">الخصوصية</a></div></div>
 <div className="container footer-bottom"><span>© 2026 موهبة – أكثر من مجرد لعبة</span><span>صُمم بشغف لكرة القدم</span></div>
     </footer>
   );
