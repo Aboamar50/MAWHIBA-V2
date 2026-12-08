@@ -47,6 +47,44 @@ export function Home() {
     <div className="quick-card">
         <div className="quick-card__head">
           <Trophy size={18} />
+        </div>
+        <h3>كرة القدم</h3>
+        <p>الأندية، الفرق، اللاعبون</p>
+        <div className="quick-card__actions">
+          <Link href="/clubs">الأندية</Link>
+          <Link href="/teams">الفرق</Link>
+          <Link href="/players">اللاعبون</Link>
+        </div>
+      </div>
+
+      <div className="quick-card">
+        <div className="quick-card__head">
+          <CalendarDays size={18} />
+        </div>
+        <h3>المباريات</h3>
+        <p>جدول الترتيب، جدول المباريات، نتائج المباريات، لايف</p>
+        <div className="quick-card__actions">
+          <Link href="/competitions">جدول الترتيب</Link>
+          <Link href="/competitions">جدول المباريات</Link>
+          <Link href="/competitions">نتائج المباريات</Link>
+          <Link href="/live">لايف</Link>
+        </div>
+      </div>
+
+      <div className="quick-card">
+        <div className="quick-card__head">
+          <Trophy size={18} />
+        </div>
+        <h3>الفعاليات</h3>
+        <p>البطولات، الدواري</p>
+        <div className="quick-card__actions">
+          <Link href="/competitions">البطولات</Link>
+          <Link href="/competitions">الدواري</Link>
+        </div>
+      </div>
+    <div className="quick-card">
+        <div className="quick-card__head">
+          <Trophy size={18} />
           <span>الكيانات</span>
         </div>
         <h3>كرة القدم</h3>
