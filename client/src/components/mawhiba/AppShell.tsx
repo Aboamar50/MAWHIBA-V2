@@ -137,7 +137,7 @@ export function SiteHeader() {
           <Link href="/membership" onClick={() => setOpen(false)}><Crown size={18} />العضويات</Link>
         </div>
       )}
-    </header><aside className="left-green-rail" aria-label="اختصارات سريعة" >{[
+    </header><aside className="left-green-rail" aria-label="اختصارات سريعة">{[
         { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
@@ -190,10 +190,10 @@ useEffect(() => {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
-<div className="footer-brand" style={{ order: 99, textAlign: "left", marginLeft: "auto" }}>
+        <div className="footer-brand">
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
 
-        منصة موهبة لكرة القدم الشاملة
+          <p>منصة كرة القدم الشاملة التي تجمع اللاعب والمشجع والنادي والكشاف في تجربة واحدة.</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
   <span
     style={{
