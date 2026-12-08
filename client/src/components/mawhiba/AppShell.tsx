@@ -13,7 +13,7 @@ import {
   Menu,
   Search,
   Shield,
-  ShoppingBag,
+
   Sparkles,
   Trophy,
   UsersRound,
@@ -29,6 +29,8 @@ import {
   Bookmark,
   Calendar,
   Bot,
+  ShoppingBag,
+  MessageCircle,
 } from "lucide-react";
 const navItems = [
   { href: "/", label: "الرئيسية", icon: Home },
@@ -135,29 +137,27 @@ export function SiteHeader() {
           <Link href="/membership" onClick={() => setOpen(false)}><Crown size={18} />العضويات</Link>
         </div>
       )}
-    </header>
-    <aside className="left-green-rail" aria-label="اختصارات سريعة">{[
+    </header><aside className="left-green-rail" aria-label="اختصارات سريعة">{[
         { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
-        { href: "/account?tab=history", label: "سجل المشاهدة", icon: Clock },
-        { href: "/account?tab=saved", label: "المحفوظات", icon: Bookmark },
-        { href: "/account?tab=schedule", label: "مواعيدي", icon: Calendar },
-        { href: "/account?tab=assistant", label: "مساعد موهبة", icon: Bot },
+        { href: "/store", label: "المتجر", icon: ShoppingBag },
+        { href: "/chat", label: "الشات", icon: MessageCircle },
         { href: "/account", label: "حسابي", icon: User },
       ].map((entry) => {
         const RailIcon = entry.icon;
         return (
-          <Link key={entry.label} href={entry.href} title={entry.label} className="left-green-rail__item">
-          <RailIcon size={18} strokeWidth={2.2} color="#f97316" />
-
+          <Link key={entry.label} href={entry.href} title={entry.label} aria-label={entry.label} className="left-green-rail-item">
+            <RailIcon size={18} strokeWidth={2.2} color="#a3e635" />
           </Link>
-    ); })}
+        );
+      })}</aside>
 
-      </aside>
-    </>
-  );
-  }
+    
+  
+  
+  </>
+    );
     
     
     
@@ -274,7 +274,8 @@ export function MatchRow({ match, compact = false }: { match: { id: string; time
 export function LogoStrip({ items }: { items: { name: string; initials: string; color: string }[] }) {
   return <div className="logo-strip">{items.map((item) => <div className="logo-chip" key={item.name}><TeamBadge initials={item.initials} color={item.color} size="sm" /><span>{item.name}</span></div>)}</div>;
 }
-
+}
 export function TableHeader({ children }: { children: ReactNode }) { return <div className="table-header">{children}</div>; }
 
 export const utilityIcons = { CalendarDays, ShoppingBag, Crown, Trophy };
+
