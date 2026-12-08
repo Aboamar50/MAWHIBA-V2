@@ -81,38 +81,33 @@ export function SiteHeader() {
         </button>
         <Link href="/" className="header-brand" onClick={() => setOpen(false)}>
    <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
-      </Link>
-      <button
+      </Link><button
         type="button"
         className="lang-toggle-btn"
-        onClick={() => {
-          const nextLang = document.documentElement.lang === "en" ? "ar" : "en";
+        onClick={(e) => {
+          const btn = e.currentTarget;
+          const isEn = btn.textContent?.trim() === "AR";
+          const nextLang = isEn ? "ar" : "en";
+          btn.textContent = nextLang === "ar" ? "EN" : "AR";
           document.documentElement.lang = nextLang;
           document.documentElement.dir = nextLang === "ar" ? "rtl" : "ltr";
         }}
-        aria-label="تبديل اللغة العربية والإنجليزية"
+        aria-label="تبديل اللغة"
         style={{
-          marginInlineStart: "10px",
-          padding: "4px 10px",
+          marginInlineStart: "12px",
+          padding: "5px 12px",
           borderRadius: "8px",
-          border: "1px solid rgba(255,255,255,0.22)",
-          background: "rgba(255,255,255,0.08)",
-          color: "#ffffff",
+          border: "none",
+          background: "#a3e635",
+          color: "#09090b",
           fontSize: "12px",
-          fontWeight: 700,
+          fontWeight: 800,
           cursor: "pointer",
         }}
       >
-        EN / AR
+        EN
       </button>
-      <button
-        type="button"
-        className="icon-button search-trigger"
-        aria-label="بحث"
-        style={{ marginInlineEnd: "12px" }}
-      >
-        <Search size={18} />
-      </button>
+      
       <nav className="desktop-nav" aria-label="التنقل الرئيسي">
         {navItems.map((item) => {
           const active = location === item.href || (item.href !== "/" && location.startsWith(item.href));
