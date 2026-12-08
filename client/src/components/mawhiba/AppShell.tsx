@@ -17,6 +17,8 @@ import {
   Sparkles,
   Trophy,
   UsersRound,
+Users,
+  Compass,  
   X,
   Youtube,
   Home,
@@ -138,13 +140,15 @@ export function SiteHeader() {
         </div>
       )}
     </header><aside className="left-green-rail" aria-label="اختصارات سريعة">{[
-        { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
+{ href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
+        { href: "/community", label: "المجتمع", icon: Users },
+        { href: "/directory", label: "الدليل الرياضي", icon: Compass },
         { href: "/store", label: "المتجر", icon: ShoppingBag },
         { href: "/chat", label: "الشات", icon: MessageCircle },
         { href: "/account", label: "حسابي", icon: User },
-      ].map((entry) => {
+        ].map((entry) => {
         const RailIcon = entry.icon;
         return (
           <Link key={entry.label} href={entry.href} title={entry.label} aria-label={entry.label} className="left-green-rail-item">
