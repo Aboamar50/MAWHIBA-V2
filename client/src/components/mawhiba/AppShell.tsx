@@ -162,7 +162,7 @@ export function SiteHeader() {
     
     
   
-
+  }
 export function SiteFooter() {
 const [stats, setStats] = useState({ today: 1, total: 1 });
 
@@ -274,7 +274,7 @@ export function MatchRow({ match, compact = false }: { match: { id: string; time
 export function LogoStrip({ items }: { items: { name: string; initials: string; color: string }[] }) {
   return <div className="logo-strip">{items.map((item) => <div className="logo-chip" key={item.name}><TeamBadge initials={item.initials} color={item.color} size="sm" /><span>{item.name}</span></div>)}</div>;
 }
-}
+
 export function TableHeader({ children }: { children: ReactNode }) { return <div className="table-header">{children}</div>; }
 
 export const utilityIcons = { CalendarDays, ShoppingBag, Crown, Trophy };
