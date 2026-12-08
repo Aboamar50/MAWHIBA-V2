@@ -94,7 +94,7 @@ export function SiteHeader() {
         }}
         aria-label="تبديل اللغة"
         style={{
-          marginInlineStart: "30px",
+          marginInlineEnd: "30px",
           padding: "5px 12px",
           borderRadius: "8px",
           border: "none",
