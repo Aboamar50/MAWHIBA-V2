@@ -230,9 +230,9 @@ useEffect(() => {
     }}
   >
     إجمالي الزوار: {stats.total.toLocaleString("en-US")}
-  </span>
-</div>
-          <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
+   </span>
+      <div className="socials"><span><Youtube size={16} /></span><span><Facebook size={16} /></span><span><Instagram size={16} /></span></div>
+    </div>
         </div>
       
 
