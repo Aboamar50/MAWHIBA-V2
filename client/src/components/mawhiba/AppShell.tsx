@@ -193,7 +193,7 @@ useEffect(() => {
         <div className="footer-brand">
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
 
-          <p>منصة كرة القدم الشاملة التي تجمع اللاعب والمشجع والنادي والكشاف في تجربة واحدة.</p>
+        منصة موهبة لكرة القدم الشاملة
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
   <span
     style={{
