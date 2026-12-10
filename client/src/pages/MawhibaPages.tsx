@@ -251,7 +251,7 @@ export function AccountPage() {
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="الاشتراكات والحساب" title="إدارة الحساب والاشتراك" description="اختر الباقة المناسبة لفتح التفاصيل الكاملة ومتابعة الأندية والفرق والمواهب." />
+       
         <div className="membership-teaser">
           <h3>طلب اشتراك في منصة موهبة</h3>
           <p>يمكنك تفعيل العضوية للوصول إلى كافة التفاصيل والخدمات المخصصة للأعضاء والمنسوبين والإدارات.</p>
