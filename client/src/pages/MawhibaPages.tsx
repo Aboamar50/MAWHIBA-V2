@@ -44,18 +44,21 @@ export function Home() {
     </section>
 
    <section className="container quick-grid">
-    <div className="quick-card">
+<div className="quick-card">
         <div className="quick-card__head">
           <Trophy size={18} />
           <span>الكيانات</span>
         </div>
         <h3>كرة القدم</h3>
-        <p>الأندية، الفرق، اللاعبون</p>
+        <p>الأندية الممتازة ، الأندية الدرجة الأولى ، اللاعبون</p>
         <div className="quick-card__actions">
-          <Link href="/clubs">الأندية</Link>
-          <Link href="/teams">الفرق</Link>
+          <Link href="/clubs">الأندية الممتازة</Link>
+          {" · "}
+          <Link href="/teams">الأندية الدرجة الأولى</Link>
+          {" · "}
           <Link href="/players">اللاعبون</Link>
         </div>
+      </div>
       
 
 
