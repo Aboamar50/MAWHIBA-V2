@@ -47,6 +47,7 @@ export function Home() {
     <div className="quick-card">
         <div className="quick-card__head">
           <Trophy size={18} />
+          <span>الكيانات</span>
         </div>
         <h3>كرة القدم</h3>
         <p>الأندية، الفرق، اللاعبون</p>
@@ -55,41 +56,16 @@ export function Home() {
           <Link href="/teams">الفرق</Link>
           <Link href="/players">اللاعبون</Link>
         </div>
-      </div>
+      
 
-      <div className="quick-card">
-        <div className="quick-card__head">
-          <CalendarDays size={18} />
-        </div>
-        <h3>المباريات</h3>
-        <p>جدول الترتيب، جدول المباريات، نتائج المباريات، لايف</p>
-        <div className="quick-card__actions">
-          <Link href="/competitions">جدول الترتيب</Link>
-          <Link href="/competitions">جدول المباريات</Link>
-          <Link href="/competitions">نتائج المباريات</Link>
-          <Link href="/live">لايف</Link>
-        </div>
-      </div>
 
-      <div className="quick-card">
-        <div className="quick-card__head">
-          <Trophy size={18} />
-        </div>
-        <h3>الفعاليات</h3>
-        <p>البطولات، الدواري</p>
-        <div className="quick-card__actions">
-          <Link href="/competitions">البطولات</Link>
-          <Link href="/competitions">الدواري</Link>
-        </div>
-      </div>
-  
-
-      <QuickCard icon={FileText} label="المحتوى" title=" الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
-    
+      <QuickCard icon={FileText} label="المحتوى" title="آخر الأخبار" detail="كل جديد من الملاعب المحلية والعالمية" href="/news" tone="blue" />
+      <QuickCard icon={ShieldIcon} label="المنافسات" title="جدول الترتيب" detail="متابعة ترتيب الفرق والنقاط" href="/competitions" tone="violet" />
+      <QuickCard icon={CalendarDays} label="المنافسات" title="جدول المباريات" detail="متابعة مواعيد ونتائج المباريات" href="/competitions" tone="green" />
       <QuickCard icon={FileText} label="البيانات" title="الإحصائيات" detail="أرقام وإحصائيات اللاعبين والفرق" href="/stats" tone="orange" />
       <QuickCard icon={FileText} label="التحليل" title="المحللون" detail="قراءات فنية وتحليلات المباريات" href="/news" tone="blue" /></section>
 
-    
+    <section className="container home-section"><SectionHeading eyebrow="المنافسة مستمرة" title="أبرز البطولات" href="/competitions" /><div className="competition-grid">{competitions.slice(0, 3).map((item) => <CompetitionCard item={item} key={item.id} />)}</div></section>
 
     <section className="container home-section home-lower-grid"><div className="video-card"><div className="video-card__image"><img src="/mawhiba-hero.jpg" alt="أجواء ملعب كرة القدم" /><span className="play-button"><Play size={23} fill="currentColor" /></span></div><div><span className="eyebrow">شاهد موهبة</span><h3>أكثر من مجرد لعبة</h3><p>قصص اللاعبين، كواليس البطولات، ولحظات لا تنسى.</p></div></div><div className="membership-teaser"><div className="membership-teaser__crown"><Crown size={27} /></div><span className="eyebrow">مزايا حصرية</span><h3>العضويات والاشتراكات</h3><p>كن أقرب إلى اللعبة مع مزايا مصممة لعشاق كرة القدم.</p><Link href="/membership" className="green-link">استعرض العضويات <ChevronLeft size={15} /></Link></div></section>
   </PageShell>;
@@ -515,4 +491,19 @@ export function TeamDetailPage() {
       </div>
     </PageShell>
   );
+  <div className="quick-grid neon-cards-grid">
+  {[1, 2, 3, 4, 5, 6].map((num) => (
+    <button
+      key={num}
+      type="button"
+      className="neon-card"
+    >
+      <span className="neon-card__tag">بطاقة {num}</span>
+      <h3 className="neon-card__title">عنوان البطاقة {num}</h3>
+      <p className="neon-card__desc">وصف مختصر يضاف لاحقاً</p>
+    </button>
+  ))}
+  
+</div>
+
 }

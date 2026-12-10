@@ -208,4 +208,51 @@ margin-right: auto; }
 .left-green-rail__item:hover {
   background: rgba(139, 255, 62, 0.14);
   color: #b3ff7a;
+  .neon-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.neon-card {
+  position: relative;
+  text-align: right;
+  padding: 18px;
+  border-radius: 16px;
+  background: #0d1526;
+  color: #f8fafc;
+  border: 1px solid rgba(163, 230, 53, 0.35);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.neon-card:hover,
+.neon-card:focus-visible,
+.neon-card:active {
+  transform: translateY(-2px);
+  border-color: #a3e635;
+  box-shadow:
+    0 0 12px rgba(163, 230, 53, 0.65),
+    0 0 28px rgba(163, 230, 53, 0.35),
+    inset 0 0 12px rgba(163, 230, 53, 0.22);
+  outline: none;
+}
+
+.neon-card__tag {
+  display: inline-block;
+  font-size: 12px;
+  color: #bef264;
+  margin-bottom: 8px;
+}
+
+.neon-card__title {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.neon-card__desc {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
 }
