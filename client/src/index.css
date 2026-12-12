@@ -105,10 +105,16 @@ margin-right: auto; }
 }
 
 .quick-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
   min-height: 146px;
   padding: 18px 18px 15px;
   border: 1px solid rgba(91, 153, 232, 0.25);
   border-radius: 14px;
+  overflow: hidden;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
@@ -117,6 +123,24 @@ margin-right: auto; }
   border-color: #a3e635;
 }
 
+.quick-card strong,
+.quick-card p {
+  margin: 0;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.quick-card a,
+.quick-card span,
+.quick-card button {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.quick-card:hover {
+  transform: translateY(-4px);
+  border-color: #a3e635;
+}
 .quick-card__top {
   display: flex;
   align-items: center;
