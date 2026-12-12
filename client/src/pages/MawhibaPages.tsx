@@ -36,24 +36,17 @@ export function Home() {
   return <PageShell wide>
     <section className="hero container">
       <div className="hero__image" />
-    </section>
 
- <section className="container quick-grid neon-cards-grid">
-  <div className="quick-card neon-card">
-    <div className="quick-card__head">
-      <Trophy size={18} />
-      <span>الكيانات</span>
-    </div>
     <h3>كرة القدم</h3>
     <p>الأندية الممتازة · الأندية الدرجة الأولى · اللاعبون</p>
     <div className="quick-card__actions">
       <Link href="/clubs">الأندية الممتازة</Link>
       {" · "}
-      <Link href="/teams">الأندية الدرجة الأولى</Link>
+      <Link href="/teams"></Link>
       {" · "}
       <Link href="/players">اللاعبون</Link>
     </div>
-  </div>
+  
 
   <QuickCard
     tone="cyan"
@@ -87,7 +80,7 @@ export function Home() {
     icon={ShieldIcon}
     label="التحليل"
     title="التحليل"
-    detail="إحصائيات اللاعبين والفرق · قراءات فنية وتحليلات المباريات"
+    detail="إحصائيات اللاعبين والاندية · قراءات فنية وتحليلات المباريات"
     href="/players"
   />
 
@@ -132,7 +125,7 @@ export function Home() {
     icon={ShieldIcon}
     label="الحلول"
     title="الخدمات"
-    detail="خدمات تقنية وتنظيمية للأندية والفرق"
+    detail="خدمات تقنية وتنظيمية للأندية ق"
     href="/teams"
   />
 
@@ -185,7 +178,7 @@ export function ClubsPage() {
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="الكيانات الرياضية" title="الأندية" description="للزائر استعراض البطاقة الأولى فقط؛ وبعد ذلك يلزم الاشتراك." />
+        <PageHero eyebrow="" title="الأندية" description="للزائر استعراض البطاقة الأولى فقط؛ وبعد ذلك يلزم الاشتراك." />
         {lockedNotice && (
           <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
             <span>اطلب اشتراك لفتح باقي البطاقات والدخول إلى التفاصيل.</span>
@@ -220,10 +213,10 @@ export function TeamsPage() {
   return (
     <PageShell>
       <div className="container page-content">
-        <PageHero eyebrow="الكيانات الرياضية" title="الفرق" description="للزائر استعراض بطاقات الفرق للمشاهدة فقط؛ ولفتح التفاصيل أو الباقي يلزم اشتراك." />
+        <PageHero eyebrow="" title="" description="للزائر استعراض بطاقات  للمشاهدة فقط؛ ولفتح التفاصيل أو الباقي يلزم اشتراك." />
         {lockedNotice && (
           <div style={{ marginBottom: "14px", padding: "12px 16px", borderRadius: "10px", background: "rgba(250, 204, 21, 0.14)", border: "1px solid rgba(250, 204, 21, 0.4)", color: "#fef08a", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", flexWrap: "wrap" }}>
-            <span>للدخول إلى تفاصيل الفريق أو متابعة بقية الفرق، يرجى طلب اشتراك.</span>
+            <span></span>
             <Link href="/account" className="primary-button">اطلب اشتراك</Link>
           </div>
         )}
@@ -308,7 +301,7 @@ export function CompetitionDetailPage() {
         <Link href="/competitions" className="back-link"><ChevronLeft size={15} /> العودة إلى البطولات</Link>
         <span className="eyebrow">{item.season}</span>
         <h1>{item.name}</h1>
-        <p>البطل الحالي: {item.champion} — عدد الفرق: {item.teams}</p>
+        <p>البطل الحالي: {item.champion} — عدد : {item.teams}</p>
       </div>
     </PageShell>
   );
@@ -572,7 +565,7 @@ export function TeamDetailPage() {
   return (
     <PageShell>
       <div className="container detail-page">
-        <Link href="/teams" className="back-link"><ChevronLeft size={15} /> العودة إلى الفرق</Link>
+        <Link href="/teams" className="back-link"><ChevronLeft size={15} /> </Link>
         <span className="eyebrow">{team.category}</span>
         <h1>{team.name}</h1>
         <p>لعرض تفاصيل الفريق الكاملة، يلزم تفعيل الاشتراك.</p>

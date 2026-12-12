@@ -41,7 +41,7 @@ export const competitions = [
   { id: "roshn", name: "دوري روشن السعودي", season: "2025 / 2026", teams: 18, status: "نشطة", color: "#69e88c", champion: "الهلال" },
   { id: "king", name: "كأس خادم الحرمين الشريفين", season: "2025 / 2026", teams: 32, status: "نشطة", color: "#ff8b39", champion: "قريبًا" },
   { id: "youth", name: "بطولة موهبة للفئات السنية", season: "النسخة الأولى", teams: 24, status: "تسجيل مفتوح", color: "#4d8dff", champion: "قريبًا" },
-  { id: "popular", name: "بطولة الفرق الشعبية", season: "صيف موهبة", teams: 64, status: "قريبًا", color: "#c180ff", champion: "قريبًا" },
+  { id: "popular", name: "", season: "صيف موهبة", teams: 64, status: "قريبًا", color: "#c180ff", champion: "قريبًا" },
 ];
 
 export const standings = [
@@ -63,7 +63,7 @@ export const directory = [
 ];
 
 export const membershipPlans = [
-  { name: "البرونزية", price: "مجانية", color: "#cd8b55", features: ["متابعة الأندية والفرق", "أخبار ونتائج يومية", "مشاركة في المجتمع"] },
+  { name: "البرونزية", price: "مجانية", color: "#cd8b55", features: ["", "أخبار ونتائج يومية", "مشاركة في المجتمع"] },
   { name: "الفضية", price: "29 ر.س / شهر", color: "#b7c2d2", features: ["كل مزايا البرونزية", "إحصائيات متقدمة", "تنبيهات المباريات", "خصومات المتجر"] },
   { name: "الذهبية", price: "59 ر.س / شهر", color: "#f5c84b", features: ["كل مزايا الفضية", "ملف موهبة مميز", "أولوية للكشافين", "دعوات وفعاليات خاصة"] },
 ];
