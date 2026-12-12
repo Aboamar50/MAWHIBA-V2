@@ -137,10 +137,6 @@ margin-right: auto; }
   flex-shrink: 0;
 }
 
-.quick-card:hover {
-  transform: translateY(-4px);
-  border-color: #a3e635;
-}
 .quick-card__top {
   display: flex;
   align-items: center;
@@ -150,11 +146,14 @@ margin-right: auto; }
 }
 
 .quick-card__icon,
+.quick-card__icon,
 .quick-card__icon svg {
   display: inline-flex;
   color: #a3e635;
   stroke: #a3e635;
 }
+
+
 .home-section { padding-top: 66px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 15px; margin-bottom: 20px; }
 .section-heading h2 { font-size: 25px; margin: 7px 0 0; letter-spacing: -.7px; }.section-heading p { margin: 7px 0 0; color: var(--muted); font-size: 12px; }.text-link { color: var(--green); display: inline-flex; align-items: center; gap: 3px; font-size: 12px; white-space: nowrap; }.text-link:hover, .green-link:hover { color: #c0ff91; }
