@@ -37,15 +37,16 @@ export function Home() {
     <section className="hero container">
       <div className="hero__image" />
 
-    <h3>كرة القدم</h3>
-    <p>الأندية الممتازة · الأندية الدرجة الأولى · اللاعبون</p>
-    <div className="quick-card__actions">
-      <Link href="/clubs">الأندية الممتازة</Link>
-      {" · "}
-      <Link href="/teams"></Link>
-      {" · "}
-      <Link href="/players">اللاعبون</Link>
-    </div>
+  <QuickCard
+  tone="cyan"
+  icon={Trophy}
+  label="كرة القدم"
+  title="كرة القدم"
+  detail="الأندية الممتازة · اللاعبون"
+  href="/clubs"/>
+
+
+
   
 
   <QuickCard
