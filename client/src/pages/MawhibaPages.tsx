@@ -125,7 +125,7 @@ export function Home() {
     icon={ShieldIcon}
     label="الحلول"
     title="الخدمات"
-    detail="خدمات تقنية وتنظيمية للأندية ق"
+    detail="خدمات تقنية وتنظيمية للأندية"
     href="/teams"
   />
 
