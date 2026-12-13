@@ -417,3 +417,4 @@ main > :first-child,
 .mw-matches-strip > :not(.mw-matches-strip), .mw-matches-strip [class*="mw-matches-strip"] { border: none !important; border-color: transparent !important; }
 .side-rail, .left-rail, .quick-rail, [class*="side-rail"], [class*="left-rail"], [class*="icon-rail"] { background: transparent !important; border: none !important; box-shadow: none !important; margin-top: 72px !important; gap: 14px !important; }
 .left-green-rail { background: transparent !important; border: none !important; box-shadow: none !important; margin-top: 135px !important; gap: 18px !important; }
+.left-green-rail { position: fixed !important; top: 225px !important; left: 14px !important; background: transparent !important; border: none !important; box-shadow: none !important; gap: 18px !important; z-index: 50 !important; } .left-green-rail a, .left-green-rail svg, .left-green-rail svg * { color: #ea580c !important; stroke: #ea580c !important; }
