@@ -395,18 +395,3 @@ main > :first-child,
 .mw-media-grid > .stream-card { margin: 0 !important; width: 100% !important; min-width: 0 !important; }
 .mw-media-grid .stream-card__video, .mw-media-grid .stream-card__screen { max-height: 200px !important; object-fit: cover !important; }
 @media (max-width: 900px) { .mw-media-grid { grid-template-columns: 1fr !important; } }
-/* إطارات كحلية للبطاقات والواجهة الرئيسية */
-.quick-card,
-.quick-grid > div,
-.quick-grid > a,
-[class*="card"] {
-  border-color: #0b2545 !important;
-}
-
-.hero,
-.hero-section,
-.hero-banner,
-[class*="hero"] {
-  border: 2px solid #0b2545 !important;
-  border-color: #0b2545 !important;
-}
