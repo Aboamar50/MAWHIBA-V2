@@ -373,3 +373,13 @@ button.primary,
   border: 1px solid var(--mw-border) !important;
   box-shadow: var(--mw-shadow-calm) !important;
 }
+/* فاصل واضح بين الترويسة والواجهة الرئيسية فقط */
+.site-header + main,
+.site-header + div,
+.site-header ~ main,
+.site-header ~ .page-shell,
+.site-header ~ .main-content,
+main > :first-child,
+.page-shell > :first-child {
+  margin-top: 28px !important;
+}
