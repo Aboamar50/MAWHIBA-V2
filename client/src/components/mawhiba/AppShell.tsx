@@ -142,7 +142,9 @@ export function SiteHeader() {
     </header><aside className="left-green-rail" aria-label="اختصارات سريعة">{[
 { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
+  
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
+  
         { href: "/community", label: "المجتمع", icon: Users },
         { href: "/directory", label: "الدليل الرياضي", icon: Compass },
         { href: "/store", label: "المتجر", icon: ShoppingBag },
@@ -196,6 +198,7 @@ useEffect(() => {
   <div className="footer-grid">
        <div className="footer-brand">
           <img src="/mawhiba-logo.png" alt="موهبة Mawhiba" className="h-24 w-auto object-contain" />
+          
 
         منصة موهبة لكرة القدم الشاملة
           <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginTop: "12px" }}>
