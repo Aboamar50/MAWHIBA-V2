@@ -108,6 +108,40 @@ return (
             <h3 className="stream-card__name">البث المباشر</h3>
           </div>
           <div className="stream-card__screen">
+            <div className="mw-media-grid">
+          <div className="stream-card">
+            <div className="stream-card__head">
+              <span className="stream-card__badge">فيديو</span>
+              <h3 className="stream-card__name">فيديو المنصة</h3>
+            </div>
+            <div className="stream-card__screen">
+              <video className="stream-card__video" src="/mawhiba-nero.mp4" poster="/mawhiba-banner.jpg" autoPlay loop muted playsInline />
+              <span className="stream-card__icon" aria-hidden="true">▶</span>
+            </div>
+          </div>
+
+          <div className="stream-card">
+            <div className="stream-card__head">
+              <span className="stream-card__badge stream-card__badge--live">مباشر</span>
+              <h3 className="stream-card__name">البث المباشر</h3>
+            </div>
+            <div className="stream-card__screen">
+              <video className="stream-card__video" src="/live-stream.mp4" poster="/mawhiba-banner.jpg" controls playsInline />
+              <span className="stream-card__icon" aria-hidden="true">▶</span>
+            </div>
+          </div>
+
+          <div className="stream-card">
+            <div className="stream-card__head">
+              <span className="stream-card__badge">تغطية</span>
+              <h3 className="stream-card__name">لقطات ومواهب</h3>
+            </div>
+            <div className="stream-card__screen">
+              <video className="stream-card__video" src="/highlights.mp4" poster="/mawhiba-banner.jpg" controls muted playsInline />
+              <span className="stream-card__icon" aria-hidden="true">▶</span>
+            </div>
+          </div>
+        </div>
             <video
               className="stream-card__video"
               src="/live-stream.mp4"
