@@ -518,3 +518,11 @@ footer,
   background-color: #071324 !important;
   color: #ffffff;
 }
+/* جعل الشريط الجانبي مرتبطاً بالواجهة الرئيسية ويتحرك طبيعياً مع الصفحة */
+.left-green-rail {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  transform: none !important;
+}
