@@ -65,7 +65,7 @@ return (
 <section className="hero container">
         <div className="hero__content">
           <span className="hero__badge">منصة موهبة الرياضية</span>
-          <h1>اكتشف المواهب وصناعة النجوم في الملاعب</h1>
+          <h1></h1>
           <p>
             متابعة مباشرة للمباريات والبطولات، وتغطيات مصورة، وتحليلات للأندية واللاعبين.
           </p>
