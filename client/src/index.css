@@ -253,6 +253,23 @@ margin-right: auto; }
   background: rgba(139, 255, 62, 0.14);
   color: #b3ff7a;
 }
+.stream-card {
+  max-width: 520px;
+  width: 100%;
+}
+
+.stream-card__screen {
+  aspect-ratio: 16 / 9;
+  max-height: 220px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.stream-card__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .live-cards-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

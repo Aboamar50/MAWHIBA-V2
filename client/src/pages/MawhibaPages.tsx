@@ -131,6 +131,7 @@ return (
           detail="الأندية الممتازة • اللاعبون"
           href="/clubs" />
         <QuickCard
+        
           tone="cyan"
           icon={Trophy}
           label="كرة القدم"
