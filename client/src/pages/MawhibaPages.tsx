@@ -82,8 +82,7 @@ return (
      
       
       
-              controls
-              playsInline
+      
             
       
 
