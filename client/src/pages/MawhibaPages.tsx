@@ -61,6 +61,7 @@ function QuickCard({
 export function Home() {
 return (
     <PageShell wide>
+      <div className="mw-matches-strip" dir="rtl" aria-label="مواعيد المباريات"><button type="button" className="mw-matches-strip__day-tab is-active">اليوم</button><div className="mw-matches-strip__items"><div className="mw-match-pill"><span className="mw-match-pill__club" title="الفريق الأول">⚽</span><span className="mw-match-pill__time">17:30</span><span className="mw-match-pill__club" title="الفريق الثاني">🛡️</span></div><div className="mw-match-pill"><span className="mw-match-pill__club" title="الفريق الأول">🏆</span><span className="mw-match-pill__time">19:00</span><span className="mw-match-pill__club" title="الفريق الثاني">⚡</span></div></div></div>
 <section className="hero container">
         <div className="hero__content">
           <span className="hero__badge">منصة موهبة الرياضية</span>
