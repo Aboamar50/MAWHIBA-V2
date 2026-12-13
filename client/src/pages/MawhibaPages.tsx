@@ -130,15 +130,7 @@ return (
           title="كرة القدم"
           detail="الأندية الممتازة • اللاعبون"
           href="/clubs" />
-        <QuickCard
-        
-          tone="cyan"
-          icon={Trophy}
-          label="كرة القدم"
-          title="كرة القدم"
-          detail="الأندية الممتازة · اللاعبون"
-          href="/clubs" 
-          />
+      
         
 
         <QuickCard
