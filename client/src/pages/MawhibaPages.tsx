@@ -80,27 +80,7 @@ return (
       </section>
 
      
-        <div className="stream-card">
-          <div className="stream-card__head">
-            <span className="stream-card__badge">فيديو</span>
-            <h3 className="stream-card__name">فيديو المنصة</h3>
-          </div>
-          <div className="stream-card__screen">
-            <video
-              className="stream-card__video"
-              src="/mawhiba-hero.mp4"
-              poster="/mawhiba-banner.jpg"
-              autoPlay
-              loop
-              muted
-              playsInline
-            />
-            <span className="stream-card__icon" aria-hidden="true">
-              ▶
-            </span>
-          </div>
-        </div>
-
+      
       
               controls
               playsInline
