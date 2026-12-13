@@ -518,7 +518,7 @@ footer,
   background-color: #071324 !important;
   color: #ffffff;
 }
-/* إنزال الأيقونات لتبدأ بمحاذاة الواجهة الرئيسية على اليسار وتتحرك طبيعياً مع الصفحة */
+/* محاذاة الأيقونات بالسنتي مع زاوية الواجهة الرئيسية وحركتها الطبيعية مع الصفحة */
 .left-green-rail {
   position: relative !important;
   top: auto !important;
@@ -529,5 +529,5 @@ footer,
   width: fit-content !important;
   margin-left: 0 !important;
   margin-right: auto !important;
-  margin-top: 95px !important;
+  margin-top: 155px !important;
 }
