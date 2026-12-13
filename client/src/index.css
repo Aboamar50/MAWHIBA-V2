@@ -518,22 +518,15 @@ footer,
   background-color: #071324 !important;
   color: #ffffff;
 }
-/* جعل الشريط الجانبي مرتبطاً بالواجهة الرئيسية ويتحرك طبيعياً مع الصفحة */
+/* تثبيت الشريط على أقصى اليسار بمحاذاة الواجهة الرئيسية وحركته الطبيعية مع الصفحة */
 .left-green-rail {
   position: relative !important;
   top: auto !important;
+  bottom: auto !important;
   left: auto !important;
   right: auto !important;
   transform: none !important;
-}
-/* تثبيت الشريط على الجهة اليسرى بمحاذاة الواجهة الرئيسية وحركته الطبيعية مع الصفحة */
-.left-green-rail {
-  position: relative !important;
-  top: auto !important;
-  left: auto !important;
-  right: auto !important;
-  transform: none !important;
-  margin-inline-start: 0 !important;
-  margin-inline-end: auto !important;
-  align-self: flex-start !important;
+  width: fit-content !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
 }
