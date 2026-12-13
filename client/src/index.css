@@ -518,16 +518,14 @@ footer,
   background-color: #071324 !important;
   color: #ffffff;
 }
-/* محاذاة الأيقونات بالسنتي مع زاوية الواجهة الرئيسية وحركتها الطبيعية مع الصفحة */
+/* تثبيت الأيقونات عند زاوية الواجهة الرئيسية بالضبط لتتحرك صعوداً ونزولاً مع الصفحة */
 .left-green-rail {
-  position: relative !important;
-  top: auto !important;
-  bottom: auto !important;
-  left: auto !important;
+  position: absolute !important;
+  top: 225px !important;
+  left: 14px !important;
   right: auto !important;
+  bottom: auto !important;
+  margin: 0 !important;
   transform: none !important;
-  width: fit-content !important;
-  margin-left: 0 !important;
-  margin-right: auto !important;
-  margin-top: 155px !important;
+  z-index: 50 !important;
 }
