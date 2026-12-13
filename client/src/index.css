@@ -518,7 +518,7 @@ footer,
   background-color: #071324 !important;
   color: #ffffff;
 }
-/* تثبيت الشريط على أقصى اليسار بمحاذاة الواجهة الرئيسية وحركته الطبيعية مع الصفحة */
+/* إنزال الأيقونات لتبدأ بمحاذاة الواجهة الرئيسية على اليسار وتتحرك طبيعياً مع الصفحة */
 .left-green-rail {
   position: relative !important;
   top: auto !important;
@@ -529,4 +529,5 @@ footer,
   width: fit-content !important;
   margin-left: 0 !important;
   margin-right: auto !important;
+  margin-top: 95px !important;
 }
