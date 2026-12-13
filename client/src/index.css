@@ -529,3 +529,15 @@ footer,
   transform: none !important;
   z-index: 50 !important;
 }
+/* ضبط توازن ومساحة الفوتر الكحلي بالسنتي وتهيئته للعناوين/الرعاية مستقبلاً */
+footer,
+.footer,
+.site-footer,
+[class*="footer"] {
+  background-color: #071324 !important;
+  color: #ffffff;
+  padding-top: 1cm !important;
+  padding-bottom: 1cm !important;
+  min-height: auto !important;
+  height: auto !important;
+}
