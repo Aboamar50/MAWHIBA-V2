@@ -536,8 +536,8 @@ footer,
 [class*="footer"] {
   background-color: #071324 !important;
   color: #ffffff;
-  padding-top: 1cm !important;
-  padding-bottom: 1cm !important;
+  padding-top: 0.7cm !important;
+  padding-bottom:0.5cm !important;
   min-height: auto !important;
   height: auto !important;
 }
