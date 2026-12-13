@@ -60,55 +60,51 @@ function QuickCard({
 }
 
 export function Home() {
-return (
+  return (
     <PageShell wide>
-<section className="hero container">
-        <div className="hero__content">
-          <span className="hero__badge">منصة موهبة الرياضية</span>
-          <h1>اكتشف المواهب وصناعة النجوم في الملاعب</h1>
-          <p>
-            متابعة مباشرة للمباريات والبطولات، وتغطيات مصورة، وتحليلات للأندية واللاعبين.
-          </p>
-          <div className="hero__actions">
-            <Link href="/matches" className="btn btn--primary">
-              البث والمباريات
-            </Link>
-            <Link href="/clubs" className="btn btn--ghost">
-              استكشف الأندية
-            </Link>
+      <section className="media-row container">
+        <div className="stream-card">
+          <div className="stream-card__head">
+            <span className="stream-card__badge">فيديو</span>
+            <h3 className="stream-card__name">فيديو موهبة</h3>
+          </div>
+          <div className="stream-card__screen">
+            <video
+              className="stream-card__video"
+              src="/mawhiba-hero.mp4"
+              poster="/mawhiba-banner.jpg"
+              autoPlay
+              loop
+              muted
+              playsInline
+            />
+            <span className="stream-card__icon" aria-hidden="true">
+              ▶
+            </span>
           </div>
         </div>
 
-        <div className="hero__media">
-          <video
-            className="hero__video"
-            src="/mawhiba-hero.mp4"
-            poster="/mawhiba-banner.jpg"
-            autoPlay
-            loop
-            muted
-            playsInline
-          />
+        <div className="stream-card">
+          <div className="stream-card__head">
+            <span className="stream-card__badge stream-card__badge--live">مباشر</span>
+            <h3 className="stream-card__name">البث المباشر</h3>
+          </div>
+          <div className="stream-card__screen">
+            <video
+              className="stream-card__video"
+              src="/live-stream.mp4"
+              poster="/mawhiba-banner.jpg"
+              controls
+              playsInline
+            />
+            <span className="stream-card__icon" aria-hidden="true">
+              ▶
+            </span>
+          </div>
         </div>
       </section>
 
-      <section className="live-strip container">
-        <div className="live-strip__header">
-          <span className="live-badge">مباشر الآن</span>
-          <h2>البث المباشر والتغطية اللحظية</h2>
-        </div>
-        <div className="live-strip__player">
-          <video
-            className="live-video"
-            src="/live-stream.mp4"
-            poster="/mawhiba-banner.jpg"
-            controls
-            playsInline
-          />
-        </div>
-      </section>
-
-    <div className="quick-grid container">
+      <div className="quick-grid container">
         <QuickCard
           tone="cyan"
           icon={Trophy}
