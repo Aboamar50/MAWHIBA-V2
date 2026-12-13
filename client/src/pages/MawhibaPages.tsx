@@ -27,45 +27,114 @@ import { useState, useEffect, type ComponentType } from "react";
 import { Link, useRoute } from "wouter";
 import { clubs, competitions, directory, matches, membershipPlans, news, players, standings, teams } from "@/lib/mockData";
 import { EmptyAction, FilterBar, LogoStrip, MatchRow, MawhibaMark, PageHero, PageShell, SectionHeading, StatTile, TeamBadge } from "@/components/mawhiba/AppShell";
-
-function QuickCard({ icon: Icon, label, title, href, tone, detail }: { icon: ComponentType<{ size?: number }>; label: string; title: string; href: string; tone: string; detail: string }) {
-  return <Link href={href} className={`quick-card quick-card--${tone}`}><div className="quick-card__top"><span className="quick-card__icon"><Icon size={19} /></span><span>{label}</span></div><strong>{title}</strong><p>{detail}</p><span className="quick-card__link">استكشف <ChevronLeft size={15} /></span></Link>;
+function QuickCard({
+  icon: Icon,
+  label,
+  title,
+  href,
+  tone,
+  detail,
+}: {
+  icon: ComponentType<{ size?: number }>;
+  label: string;
+  title: string;
+  href: string;
+  tone: string;
+  detail: string;
+}) {
+  return (
+    <Link href={href} className={`quick-card quick-card--${tone}`}>
+      <div className="quick-card__top">
+        <span className="quick-card__icon">
+          <Icon size={19} />
+        </span>
+        <span>{label}</span>
+      </div>
+      <strong>{title}</strong>
+      <p>{detail}</p>
+      <span className="quick-card__link">
+        استكشف <ChevronLeft size={15} />
+      </span>
+    </Link>
+  );
 }
 
 export function Home() {
-  return <PageShell wide>
-    <section className="hero container">
-      <div className="hero__image" />
+return (
+    <PageShell wide>
+<section className="hero container">
+        <div className="hero__content">
+          <span className="hero__badge">منصة موهبة الرياضية</span>
+          <h1>اكتشف المواهب وصناعة النجوم في الملاعب</h1>
+          <p>
+            متابعة مباشرة للمباريات والبطولات، وتغطيات مصورة، وتحليلات للأندية واللاعبين.
+          </p>
+          <div className="hero__actions">
+            <Link href="/matches" className="btn btn--primary">
+              البث والمباريات
+            </Link>
+            <Link href="/clubs" className="btn btn--ghost">
+              استكشف الأندية
+            </Link>
+          </div>
+        </div>
 
-  <QuickCard
-  tone="cyan"
-  icon={Trophy}
-  label="كرة القدم"
-  title="كرة القدم"
-  detail="الأندية الممتازة · اللاعبون"
-  href="/clubs"/>
+        <div className="hero__media">
+          <video
+            className="hero__video"
+            src="/mawhiba-hero.mp4"
+            poster="/mawhiba-banner.jpg"
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+        </div>
+      </section>
 
+      <section className="live-strip container">
+        <div className="live-strip__header">
+          <span className="live-badge">مباشر الآن</span>
+          <h2>البث المباشر والتغطية اللحظية</h2>
+        </div>
+        <div className="live-strip__player">
+          <video
+            className="live-video"
+            src="/live-stream.mp4"
+            poster="/mawhiba-banner.jpg"
+            controls
+            playsInline
+          />
+        </div>
+      </section>
 
+    <div className="quick-grid container">
+        <QuickCard
+          tone="cyan"
+          icon={Trophy}
+          label="كرة القدم"
+          title="كرة القدم"
+          detail="الأندية الممتازة · اللاعبون"
+          href="/clubs"
+        />
 
-  
+        <QuickCard
+          tone="cyan"
+          icon={CalendarDays}
+          label="المنافسات"
+          title="المباريات"
+          detail="جدول الترتيب · جدول المباريات · نتائج المباريات · لايف"
+          href="/matches"
+        />
 
-  <QuickCard
-    tone="cyan"
-    icon={CalendarDays}
-    label="المنافسات"
-    title="المباريات"
-    detail="جدول الترتيب · جدول المباريات · نتائج المباريات · لايف"
-    href="/matches"
-  />
-
-  <QuickCard
-    tone="cyan"
-    icon={Trophy}
-    label="البطولات"
-    title="الفعاليات"
-    detail="البطولات · الدوريات"
-    href="/tournaments"
-  />
+        <QuickCard
+          tone="cyan"
+          icon={Trophy}
+          label="البطولات"
+          title="الفعاليات"
+          detail="البطولات · الدوريات"
+          href="/tournaments"
+        />
 
   <QuickCard
     tone="cyan"
@@ -147,12 +216,15 @@ export function Home() {
     detail="منتجات ومستلزمات رياضية"
     href="/clubs"
   />
-</section>
 
+</div>
 
-
-  </PageShell>;
+</PageShell>
+  );
 }
+
+
+
 
 function ShieldIcon({ size }: { size?: number }) { return <ShieldGlyph size={size} />; }
 function ShieldGlyph({ size = 20 }: { size?: number }) { return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M12 3 20 6v5c0 5.2-3.3 8.4-8 10-4.7-1.6-8-4.8-8-10V6l8-3Z" /><path d="m8.5 12 2.2 2.2 4.8-4.8" /></svg>; }
