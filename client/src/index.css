@@ -414,3 +414,4 @@ main > :first-child,
 .matches-strip, .today-matches, .schedule-bar, [class*="match-strip"], [class*="matches-bar"], [class*="schedule"] { border: 2px solid #84cc16 !important; border-color: #84cc16 !important; }
 .quick-card__category, .quick-card__kicker, .quick-card__tag, .quick-card__top span, .quick-grid [class*="card"] > div:first-child span:last-child { color: #ea580c !important; }
 .mw-matches-strip, [class*="mw-matches-strip"] { border: 2px solid #84cc16 !important; border-color: #84cc16 !important; }
+.mw-matches-strip > :not(.mw-matches-strip), .mw-matches-strip [class*="mw-matches-strip"] { border: none !important; border-color: transparent !important; }
