@@ -58,15 +58,32 @@ function QuickCard({
     </Link>
   );
 }
-
 export function Home() {
-  return (
+return (
     <PageShell wide>
-      <section className="media-row container">
+<section className="hero container">
+        <div className="hero__content">
+          <span className="hero__badge">منصة موهبة الرياضية</span>
+          <h1>اكتشف المواهب وصناعة النجوم في الملاعب</h1>
+          <p>
+            متابعة مباشرة للمباريات والبطولات، وتغطيات مصورة، وتحليلات للأندية واللاعبين.
+          </p>
+          <div className="hero__actions">
+            <Link href="/matches" className="btn btn--primary">
+              البث والمباريات
+            </Link>
+            <Link href="/clubs" className="btn btn--ghost">
+              استكشف الأندية
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="media-row container" aria-label="الفيديو والبث المباشر">
         <div className="stream-card">
           <div className="stream-card__head">
             <span className="stream-card__badge">فيديو</span>
-            <h3 className="stream-card__name">فيديو موهبة</h3>
+            <h3 className="stream-card__name">فيديو المنصة</h3>
           </div>
           <div className="stream-card__screen">
             <video
@@ -105,14 +122,23 @@ export function Home() {
       </section>
 
       <div className="quick-grid container">
+        
+        <QuickCard
+          tone="cyan"
+          icon={Trophy}
+          label="كرة القدم"
+          title="كرة القدم"
+          detail="الأندية الممتازة • اللاعبون"
+          href="/clubs" />
         <QuickCard
           tone="cyan"
           icon={Trophy}
           label="كرة القدم"
           title="كرة القدم"
           detail="الأندية الممتازة · اللاعبون"
-          href="/clubs"
-        />
+          href="/clubs" 
+          />
+        
 
         <QuickCard
           tone="cyan"
@@ -216,6 +242,7 @@ export function Home() {
 </div>
 
 </PageShell>
+
   );
 }
 
@@ -627,6 +654,7 @@ export function StorePage() {
     </PageShell>
   );
 }
+
 
 export function TeamDetailPage() {
   const [, params] = useRoute("/teams/:id");
