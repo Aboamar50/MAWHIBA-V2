@@ -253,3 +253,19 @@ margin-right: auto; }
   background: rgba(139, 255, 62, 0.14);
   color: #b3ff7a;
 }
+.live-cards-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.live-cards-row > * {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .live-cards-row {
+    grid-template-columns: 1fr;
+  }
+}
