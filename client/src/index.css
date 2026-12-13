@@ -355,7 +355,7 @@ button.primary,
   color: var(--mw-blue) !important;
 }
 
-/* 6. البرتقالي (5%) للتنبيهات واللمسات البصرية */
+/* 6. البرتقالي (10%) للتنبيهات واللمسات البصرية */
 .alert-badge,
 .notice-pill,
 .stream-card__badge--live {
