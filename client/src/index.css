@@ -253,8 +253,10 @@ margin-right: auto; }
   background: rgba(139, 255, 62, 0.14);
   color: #b3ff7a;
 }
+/* 1. حماية الشعار الأصلي بالكامل (في الهيدر والفوتر) */
 .header-brand,
-.header-brand img {
+.header-brand img,
+footer img[src*="mawhiba-logo"] {
   filter: none !important;
   mix-blend-mode: normal !important;
   background: transparent !important;
@@ -273,93 +275,101 @@ margin-right: auto; }
   --mw-shadow-calm: 0 2px 8px rgba(10, 25, 47, 0.05);
 }
 
+/* 2. تحويل جميع الصفحات والأقسام والهيرو والفوتر إلى الأبيض (58%) */
+html,
 body,
+#root,
 main,
+section,
+article,
+footer,
 .page-shell,
-.main-content {
-  background-color: var(--mw-white);
+.main-content,
+.hero,
+.hero-section,
+.hero-card,
+.hero-banner,
+.site-footer,
+.footer,
+.inner-page,
+.page-container,
+.section-card,
+.content-box {
+  background: var(--mw-white) !important;
+  background-color: var(--mw-white) !important;
   color: var(--mw-navy);
 }
 
+/* 3. حصر الكحلي (20%) في الهيدر والقوائم والعناوين والنصوص الرئيسية */
 .site-header {
-  background-color: var(--mw-navy);
-  color: var(--mw-white);
+  background-color: var(--mw-navy) !important;
+  color: var(--mw-white) !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: none;
+  box-shadow: none !important;
 }
 
-h1, h2, h3, h4,
-.section-title,
-.nav-link {
-  color: var(--mw-navy);
-}
-
+.site-header a,
 .site-header .nav-link {
-  color: var(--mw-white);
+  color: var(--mw-white) !important;
 }
 
+h1, h2, h3, h4, h5, h6,
+.hero h1,
+.hero-title,
+.section-title,
+.card-title {
+  color: var(--mw-navy) !important;
+}
+
+p,
+.hero p,
+.hero-subtitle,
+.section-desc,
+footer p,
+footer span,
+footer a {
+  color: var(--mw-navy-sub) !important;
+}
+
+footer,
+.site-footer {
+  border-top: 1px solid var(--mw-border) !important;
+}
+
+/* 4. الأخضر الفسفوري (10%) للأزرار والتفاعلات */
 button.primary,
 .btn-primary,
 .lang-toggle-btn,
 .nav-link.active,
 [data-active="true"] {
-  background-color: var(--mw-green);
-  color: var(--mw-green-ink);
-  box-shadow: none;
+  background-color: var(--mw-green) !important;
+  color: var(--mw-green-ink) !important;
+  box-shadow: none !important;
 }
 
+/* 5. الأزرق (7%) للإحصائيات والمعلومات الرياضية */
 .stat-number,
 .stat-value,
 .stats-highlight,
 .match-stat {
-  color: var(--mw-blue);
+  color: var(--mw-blue) !important;
 }
 
+/* 6. البرتقالي (5%) للتنبيهات واللمسات البصرية */
 .alert-badge,
 .notice-pill,
 .stream-card__badge--live {
-  background-color: var(--mw-orange);
-  color: var(--mw-navy);
-  box-shadow: none;
+  background-color: var(--mw-orange) !important;
+  color: var(--mw-navy) !important;
+  box-shadow: none !important;
 }
 
+/* 7. حدود هادئة للبطاقات دون توهج أو ظلال مبالغ فيها */
 .card,
 .panel,
-.stream-card {
-  background-color: var(--mw-white);
-  border: 1px solid var(--mw-border);
-  box-shadow: var(--mw-shadow-calm);
-}
-.stream-card {
-  max-width: 520px;
-  width: 100%;
-}
-
-.stream-card__screen {
-  aspect-ratio: 16 / 9;
-  max-height: 220px;
-  overflow: hidden;
-  border-radius: 14px;
-}
-
-.stream-card__video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.live-cards-row {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.live-cards-row > * {
-  width: 100%;
-  min-width: 0;
-}
-
-@media (max-width: 768px) {
-  .live-cards-row {
-    grid-template-columns: 1fr;
-  }
+.stream-card,
+.quick-card {
+  background-color: var(--mw-white) !important;
+  border: 1px solid var(--mw-border) !important;
+  box-shadow: var(--mw-shadow-calm) !important;
 }
