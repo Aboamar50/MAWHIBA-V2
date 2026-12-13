@@ -120,6 +120,7 @@ return (
             </div>
           </div>
 
+      <div className="mw-media-grid">
           <div className="stream-card">
             <div className="stream-card__head">
               <span className="stream-card__badge stream-card__badge--live">مباشر</span>
@@ -141,6 +142,7 @@ return (
               <span className="stream-card__icon" aria-hidden="true">▶</span>
             </div>
           </div>
+        </div>
         </div>
             <video
               className="stream-card__video"

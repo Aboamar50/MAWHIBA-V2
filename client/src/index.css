@@ -391,3 +391,7 @@ main > :first-child,
 .mw-match-pill { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: #ffffff; border: 1px solid rgba(10, 25, 47, 0.12); }
 .mw-match-pill__club { width: 24px; height: 24px; border-radius: 50%; background: #f8fafc; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; overflow: hidden; }
 .mw-match-pill__time { color: #0a192f; font-size: 12px; font-weight: 700; direction: ltr; }
+.mw-media-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; margin: 18px 0 22px !important; width: 100% !important; box-sizing: border-box !important; }
+.mw-media-grid > .stream-card { margin: 0 !important; width: 100% !important; min-width: 0 !important; }
+.mw-media-grid .stream-card__video, .mw-media-grid .stream-card__screen { max-height: 200px !important; object-fit: cover !important; }
+@media (max-width: 900px) { .mw-media-grid { grid-template-columns: 1fr !important; } }
