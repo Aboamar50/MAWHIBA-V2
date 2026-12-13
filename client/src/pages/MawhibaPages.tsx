@@ -67,14 +67,13 @@ return (
           <span className="hero__badge"></span>
           <h1></h1>
           <p>
-            متابعة مباشرة للمباريات والبطولات، وتغطيات مصورة، وتحليلات للأندية واللاعبين.
           </p>
           <div className="hero__actions">
             <Link href="/matches" className="btn btn--primary">
-              البث والمباريات
+              
             </Link>
             <Link href="/clubs" className="btn btn--ghost">
-              استكشف الأندية
+              
             </Link>
           </div>
         </div>
