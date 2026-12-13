@@ -510,3 +510,11 @@ main > :first-child,
   0% { transform: translateX(0); }
   100% { transform: translateX(50%); }
 }
+/* إرجاع أسفل الصفحة (الفوتر) إلى الكحلي كما كان دون تغيير محتواه */
+footer,
+.footer,
+.site-footer,
+[class*="footer"] {
+  background-color: #071324 !important;
+  color: #ffffff;
+}
