@@ -744,3 +744,46 @@ header,
     gap: 12px;
   }
 }
+/* =========================================================
+   إرجاع الشعار وتنظيف البطاقات وإزالة "استكشف" الداخلية
+   ========================================================= */
+
+/* 1) إرجاع الشعار لوضعه الطبيعي بدون إزاحة أو تغيير نسبة */
+header img,
+.site-header img,
+.top-header img,
+.navbar img,
+[class*="header"] img,
+.mawhiba-logo,
+.brand-logo {
+  position: static !important;
+  transform: none !important;
+  z-index: auto !important;
+  max-height: 54px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* 2) منع تحول العناصر الداخلية داخل البطاقة إلى مربعات/حدود مستقلة */
+.quick-card > div,
+.quick-card > a,
+.mawhiba-card > div,
+.mawhiba-card > a,
+[class*="quick-card"] > div,
+[class*="feature-card"] > div {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+/* 3) إخفاء كلمة "استكشف" الإضافية داخل البطاقات */
+.quick-card [class*="explore"],
+.quick-card .card-explore,
+.quick-card .explore-btn,
+.mawhiba-card [class*="explore"],
+.mawhiba-card .card-explore,
+.mawhiba-card .explore-btn,
+[class*="quick-card"] a:last-child:not(:first-child) {
+  display: none !important;
+}
