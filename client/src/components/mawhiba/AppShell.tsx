@@ -124,9 +124,17 @@ export function SiteHeader() {
         })}
       </nav>
      <button type="button" className="icon-button search-trigger" aria-label="بحث" style={{ marginInlineEnd: "auto", marginInlineStart: "24px" }}><Search size={18} /></button>
-      <div className="header-actions">
-        <Link href="/login" className="login-button"><CircleUserRound size={16} /> <span>تسجيل الدخول</span></Link>
-      </div>
+  <div className="header-actions">
+  <Link href="/login" className="login-button">
+    <CircleUserRound size={16} />
+    <span>تسجيل الدخول</span>
+  </Link>
+  <img
+    src="/mawhiba-logo.jpg"
+    alt="Yemen FIFA"
+    className="h-10 w-auto object-contain"
+  />
+</div>
         </div>
       
       {open && (
