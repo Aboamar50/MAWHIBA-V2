@@ -129,11 +129,11 @@ export function SiteHeader() {
     <CircleUserRound size={16} />
     <span>تسجيل الدخول</span>
   </Link>
-  <img
-    src="/mawhiba-logo.jpg"
-    alt="Yemen FIFA"
-    className="h-10 w-auto object-contain"
-  />
+img
+  src="/yemen-logo.jpg"
+  alt="Yemen FIFA"
+  className="h-10 w-auto object-contain"
+  
 </div>
         </div>
       
