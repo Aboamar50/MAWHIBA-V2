@@ -124,7 +124,7 @@ export function SiteHeader() {
         })}
       </nav>
      <button type="button" className="icon-button search-trigger" aria-label="بحث" style={{ marginInlineEnd: "auto", marginInlineStart: "24px" }}><Search size={18} /></button>
-<div className="header-actions"style={{ gap: "16px" }}>
+<div className="header-actions"style={{ gap: "18px" }}>
   <img
     src="/yemen-logo.jpg"
     alt="Yemen FIFA"
