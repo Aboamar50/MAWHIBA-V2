@@ -787,3 +787,23 @@ header img,
 [class*="quick-card"] a:last-child:not(:first-child) {
   display: none !important;
 }
+/* =========================================================
+   إرجاع مقاس الشعار الأصلي فقط دون المساس بالبطاقات
+   ========================================================= */
+
+header img,
+.site-header img,
+.top-header img,
+.navbar img,
+[class*="header"] img,
+.mawhiba-logo,
+.brand-logo {
+  position: static !important;
+  transform: none !important;
+  z-index: auto !important;
+  max-height: none !important;
+  max-width: none !important;
+  height: auto !important;
+  width: auto !important;
+  object-fit: contain !important;
+}
