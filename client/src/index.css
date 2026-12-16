@@ -520,8 +520,8 @@ footer,
 }
 .yemen-league-card-badge {
   position: absolute;
-  top: 6px;
-  left: 8px;
+  top: 0px;
+  left: 0px;
   width: 100px;
   height: 100px;
   object-fit: contain;
