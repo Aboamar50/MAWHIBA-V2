@@ -468,8 +468,8 @@ main > :first-child,
 }
 
 @keyframes clubsMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
 }
 /* إرجاع أسفل الصفحة (الفوتر) إلى الكحلي كما كان دون تغيير محتواه */
 footer,
