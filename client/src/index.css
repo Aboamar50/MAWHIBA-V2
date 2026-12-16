@@ -430,21 +430,24 @@ main > :first-child,
   background: transparent;
   border: none;
 }
+
 .clubs-ticker-track {
   display: flex;
   width: max-content;
   gap: 16px;
   animation: clubsMarquee 26s linear infinite;
 }
+
 .clubs-ticker-wrap:hover .clubs-ticker-track {
   animation-play-state: paused;
 }
+
 .club-logo-circle {
   width: 52px;
   height: 52px;
   border-radius: 9999px;
-  background-color: #0b192c;
-  border: 1.5px solid #1e3a5f;
+  background-color: transparent;
+  border: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -452,19 +455,21 @@ main > :first-child,
   overflow: hidden;
   transition: transform 0.2s ease;
 }
+
 .club-logo-circle:hover {
   transform: scale(1.08);
 }
+
 .club-logo-circle img {
   width: 72%;
   height: 72%;
   object-fit: contain;
 }
+
 @keyframes clubsMarquee {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
-
 /* إرجاع أسفل الصفحة (الفوتر) إلى الكحلي كما كان دون تغيير محتواه */
 footer,
 .footer,
