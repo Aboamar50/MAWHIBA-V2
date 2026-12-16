@@ -463,8 +463,8 @@ main > :first-child,
 }
 
 .club-logo-circle img {
-  width: 120%;
-  height: 120%;
+  width: 130%;
+  height: 130%;
   object-fit: contain;
   display: block;
 }
