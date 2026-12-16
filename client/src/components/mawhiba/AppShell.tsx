@@ -155,9 +155,9 @@ export function SiteHeader() {
   
         { href: "/account?tab=messages", label: "الرسائل", icon: Mail },
   
-        { href: "/community", label: "المجتمع", icon: Users },
+      
         { href: "/directory", label: "الدليل الرياضي", icon: Compass },
-        { href: "/store", label: "المتجر", icon: ShoppingBag },
+      
         { href: "/chat", label: "الشات", icon: MessageCircle },
         { href: "/account", label: "حسابي", icon: User },
         ].map((entry) => {
