@@ -543,3 +543,11 @@ footer,
   color: #7ceb00 !important;
   stroke: #7ceb00 !important;
 }
+.clubs-ticker-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
