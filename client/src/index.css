@@ -438,20 +438,29 @@ main > :first-child,
   width: max-content;
   gap: 16px;
   will-change: transform;
-  /* زِد الرقم هنا لزيادة البطء (مثلاً 60s للحركة البطيئة المريحة للعين) */
-  animation: clubsMarqueeLTR 60s linear infinite;
+  animation: clubsMarqueeLTR 26s linear infinite;
 }
 
-@keyframes clubsMarqueeLTR {
-  0% {
-    /* يبدأ من خارج اليسار بالكامل */
-    transform: translateX(-100%);
-  }
-  100% {
-    /* يكمل خروجه من أقصى اليمين ثم يبدأ دورة جديدة من البداية */
-    transform: translateX(calc(100vw + 100%));
-  }
+.club-logo-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid #7ceb00;
+  box-shadow: 0 0 8px rgba(124, 235, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+.club-logo-circle:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(124, 235, 0, 0.65);
+}
+
 @keyframes clubsMarqueeLTR {
   0% {
     transform: translateX(-100%);
