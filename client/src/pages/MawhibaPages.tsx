@@ -95,7 +95,7 @@ return (
           title={`نادي ${i + 1}`}
         >
           <img
-            src={`/club-logos/${i + 1}.jpg`}
+          src={`/club-logos/${i + 1}.png`}
             alt={`شعار النادي ${i + 1}`}
           />
         </div>

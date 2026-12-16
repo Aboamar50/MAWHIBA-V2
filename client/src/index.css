@@ -482,6 +482,7 @@ main > :first-child,
     transform: translate3d(0%, 0, 0);
   }
 }
+
 /* إرجاع أسفل الصفحة (الفوتر) إلى الكحلي كما كان دون تغيير محتواه */
 footer,
 .footer,
