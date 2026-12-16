@@ -488,7 +488,7 @@ footer,
 /* تثبيت الأيقونات عند زاوية الواجهة الرئيسية بالضبط لتتحرك صعوداً ونزولاً مع الصفحة */
 .left-green-rail {
   position: absolute !important;
-  top: 225px !important;
+  top: 200px !important;
   left: 14px !important;
   right: auto !important;
   bottom: auto !important;
