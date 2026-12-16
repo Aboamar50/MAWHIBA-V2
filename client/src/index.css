@@ -421,10 +421,10 @@ main > :first-child,
 .left-green-rail { position: fixed !important; top: 192px !important; left: 14px !important; background: transparent !important; border: none !important; box-shadow: none !important; gap: 14px !important; z-index: 50 !important; } .left-green-rail a, .left-green-rail svg, .left-green-rail svg * { color: #ea580c !important; stroke: #ea580c !important; }
 .left-green-rail { position: fixed !important; top: 0 !important; left: 14px !important; margin: 0 !important; padding: 0 !important; transform: translateY(395px) !important; background: transparent !important; border: none !important; box-shadow: none !important; gap: 14px !important; z-index: 50 !important; } .left-green-rail a, .left-green-rail svg, .left-green-rail svg * { color: #ea580c !important; stroke: #ea580c !important; }
 .left-green-rail { position: fixed !important; top: 0 !important; left: 14px !important; margin: 0 !important; padding: 0 !important; transform: translateY(205px) !important; background: transparent !important; border: none !important; box-shadow: none !important; gap: 14px !important; z-index: 50 !important; } .left-green-rail a, .left-green-rail svg, .left-green-rail svg * { color: #ea580c !important; stroke: #ea580c !important; }
-/* شريط شعارات الأندية الـ 14 المتحرك - دائري وشفاف من اليسار إلى اليمين */
+/* شريط شعارات الأندية المتحرك - دائري وشفاف من اليسار إلى اليمين */
 .clubs-ticker-wrap {
   width: 100%;
-  margin: 22px 0;
+  margin: 20px 0;
   padding: 6px 0;
   overflow: hidden;
   direction: ltr;
@@ -438,7 +438,7 @@ main > :first-child,
   width: max-content;
   gap: 16px;
   will-change: transform;
-  animation: clubsMarqueeLeftToRight 26s linear infinite;
+  animation: clubsMarqueeLTR 28s linear infinite;
 }
 
 .clubs-ticker-wrap:hover .clubs-ticker-track {
@@ -446,12 +446,13 @@ main > :first-child,
 }
 
 .club-logo-circle {
-  width: 54px;
-  height: 54px;
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  min-height: 56px;
   border-radius: 50%;
   background: transparent;
-  border: 1.5px solid rgba(255, 255, 255, 0.22);
-  box-shadow: none;
+  border: 1.5px solid rgba(16, 27, 53, 0.25);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -462,18 +463,18 @@ main > :first-child,
 
 .club-logo-circle:hover {
   transform: scale(1.08);
-  border-color: rgba(255, 255, 255, 0.55);
+  border-color: #101b35;
 }
 
 .club-logo-circle img {
-  width: 76%;
-  height: 76%;
-  object-fit: contain;
-  background: transparent;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
   display: block;
 }
 
-@keyframes clubsMarqueeLeftToRight {
+@keyframes clubsMarqueeLTR {
   0% {
     transform: translate3d(-50%, 0, 0);
   }
