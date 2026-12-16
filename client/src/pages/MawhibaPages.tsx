@@ -104,13 +104,21 @@ return (
 
       <div className="quick-grid container">
         
-        <QuickCard
-          tone="cyan"
-          icon={Trophy}
-          label="كرة القدم"
-          title="كرة القدم"
-          detail="الأندية الممتازة • اللاعبون"
-          href="/clubs" />
+    <div className="football-card-with-badge">
+  <QuickCard
+    tone="cyan"
+    icon={Trophy}
+    label="كرة القدم"
+    title="كرة القدم"
+    detail="الأندية الممتازة • اللاعبون"
+    href="/clubs"
+  />
+  <img
+    src="/Yemen Football League.png"
+    alt="شعار الدوري اليمني"
+    className="yemen-league-card-badge"
+  />
+</div>
       
 
         
