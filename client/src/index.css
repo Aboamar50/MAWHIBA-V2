@@ -461,6 +461,7 @@ main > :first-child,
 }
 
 .club-logo-circle img {
+  clip-path: circle(50%);
   width: 72%;
   height: 72%;
   object-fit: contain;
