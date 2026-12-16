@@ -522,8 +522,8 @@ footer,
   position: absolute;
   top: 6px;
   left: 8px;
-  width: 80px;
-  height: 70px;
+  width: 90px;
+  height: 80px;
   object-fit: contain;
   pointer-events: none;
   z-index: 2;
