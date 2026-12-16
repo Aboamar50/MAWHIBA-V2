@@ -110,9 +110,15 @@ return (
           label="كرة القدم"
           title="كرة القدم"
           detail="الأندية الممتازة • اللاعبون"
-          href="/clubs" />
+          href="/clubs"
+           />
       
-        
+        <img
+        src="/Yemen Football League.png"
+        alt="شعار الدوري اليمني"
+      className="yemen-league=card-badge" 
+      />
+      </div>
 
         <QuickCard
           tone="cyan"
@@ -213,7 +219,7 @@ return (
     href="/clubs"
   />
 
-</div>
+
 
 </PageShell>
 
