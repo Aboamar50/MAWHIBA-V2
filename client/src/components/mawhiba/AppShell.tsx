@@ -149,7 +149,7 @@ export function SiteHeader() {
           <Link href="/membership" onClick={() => setOpen(false)}><Crown size={18} />العضويات</Link>
         </div>
       )}
-    </header><aside className="left-green-rail" aria-label="اختصارات سريعة">{[
+    </header><aside className="left-green-rail" aria-label="اختصارات سريعة"><span className="rail-title">عضويتي</span>{[
 { href: "/account?tab=favorites", label: "المفضلة", icon: Star },
         { href: "/account?tab=notifications", label: "التنبيهات", icon: Bell },
   
