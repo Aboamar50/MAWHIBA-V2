@@ -449,8 +449,8 @@ main > :first-child,
 .club-logo-circle {
   width: 30px;
   height: 35px;
-  min-width: 56px;
-  min-height: 56px;
+  min-width: 45px;
+  min-height: 45px;
   border-radius: 50%;
   background: transparent;
   border: 2px solid #7ceb00;
