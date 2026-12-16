@@ -424,7 +424,7 @@ main > :first-child,
 /* شريط شعارات الأندية - صف واحد، من اليسار إلى اليمين ببطء بدون تأخير طويل */
 .clubs-ticker-wrap {
   width: 100%;
-  margin: 8px 0;
+  margin: 6px 0;
   padding: 6px 0;
   overflow: hidden;
   direction: ltr;
