@@ -87,20 +87,20 @@ return (
 {/* شريط شعارات الأندية الـ 14 المتحرك */}
 <div className="clubs-ticker-wrap" aria-label="شعارات الأندية">
   <div className="clubs-ticker-track">
-    {[...Array(2)].map((_, groupIdx) =>
-      Array.from({ length: 14 }, (_, i) => (
-        <div
-          key={`${groupIdx}-${i}`}
-          className="club-logo-circle"
-          title={`نادي ${i + 1}`}
-        >
-          <img
-          src={`/club-logos/${i + 1}.png`}
-            alt={`شعار النادي ${i + 1}`}
-          />
+  <div className="clubs-ticker-track">
+          {Array.from({ length: 14 }, (_, i) => (
+            <div
+              key={i}
+              className="club-logo-circle"
+              title={`نادي ${i + 1}`}
+            >
+              <img
+                src={`/club-logos/${i + 1}.png`}
+                alt={`شعار النادي ${i + 1}`}
+              />
+            </div>
+          ))}
         </div>
-      ))
-    )}
   </div>
 </div>
       <div className="quick-grid container">
