@@ -464,52 +464,7 @@ main > :first-child,
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
-/* شريط شعارات الأندية الـ 14 المتحرك من اليمين إلى اليسار */
-.clubs-ticker-wrap {
-  width: 100%;
-  margin: 22px 0;
-  overflow: hidden;
-  direction: rtl;
-  background: transparent;
-  border: none;
-}
-.clubs-ticker-track {
-  display: flex;
-  flex-direction: row;
-  width: max-content;
-  gap: 16px;
-  animation: clubsMarqueeRtl 26s linear infinite;
-}
-.clubs-ticker-wrap:hover .clubs-ticker-track {
-  animation-play-state: paused;
-}
-.club-logo-circle {
-  width: 52px;
-  height: 52px;
-  border-radius: 9999px;
-  background-color: #ffffff;
-  border: 2px solid #84cc16;
-  box-shadow: 0 0 8px rgba(132, 204, 22, 0.35);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  overflow: hidden;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-.club-logo-circle:hover {
-  transform: scale(1.08);
-  box-shadow: 0 0 12px rgba(132, 204, 22, 0.55);
-}
-.club-logo-circle img {
-  width: 72%;
-  height: 72%;
-  object-fit: contain;
-}
-@keyframes clubsMarqueeRtl {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(50%); }
-}
+
 /* إرجاع أسفل الصفحة (الفوتر) إلى الكحلي كما كان دون تغيير محتواه */
 footer,
 .footer,
