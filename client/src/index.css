@@ -508,4 +508,25 @@ footer,
   min-height: auto !important;
   height: auto !important;
 }
+.football-card-with-badge {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
 
+.football-card-with-badge > * {
+  width: 100%;
+}
+
+.yemen-league-card-badge {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 2;
+}
