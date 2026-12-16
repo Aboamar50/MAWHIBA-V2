@@ -496,7 +496,12 @@ footer,
   transform: none !important;
   z-index: 50 !important;
 }
-.left-green-rail *
+.left-green-rail * {
+  color: #7ceb00 !important;
+}
+.left-green-rail svg {
+  stroke: #7ceb00 !important;
+}
 /* ضبط توازن ومساحة الفوتر الكحلي بالسنتي وتهيئته للعناوين/الرعاية مستقبلاً */
 footer,
 .footer,
